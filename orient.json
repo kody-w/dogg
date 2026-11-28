@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-11-28T18:20:05.960Z",
+  "generated_utc": "2026-11-28T23:50:55.774Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 2986,
-    "frame_hash": "2d29fa006007b750da87e0841cc6e37d31719824b2517016ff33c76f68edd987",
-    "utc": "2026-11-28T18:19:59.580Z"
+    "seq": 2987,
+    "frame_hash": "17e62eaf6ae0630cfe133709b33cc05c910a12a275c15c4f24008265352349bc",
+    "utc": "2026-11-28T23:50:50.969Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 2987,
-      "head_frame": "2d29fa006007b750da87e0841cc6e37d31719824b2517016ff33c76f68edd987"
+      "count": 2988,
+      "head_frame": "17e62eaf6ae0630cfe133709b33cc05c910a12a275c15c4f24008265352349bc"
     },
     "world": {
-      "count": 2891,
-      "head_frame": "732f54e85a9b57c7c9178f34bca1c6cd4ae1e88bc07b7ec4fd26b3828b7eb987"
+      "count": 2892,
+      "head_frame": "b02d32cbe705acac403767c58ca6da8c1e6bf40de3816db02c1b2299b3f9c678"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "732f54e85a9b57c7c9178f34bca1c6cd4ae1e88bc07b7ec4fd26b3828b7eb987",
-    "seq": 2890,
-    "utc": "2026-11-28T18:20:04.606Z",
-    "tick": 2986,
-    "tick_frame": "2d29fa006007b750da87e0841cc6e37d31719824b2517016ff33c76f68edd987",
+    "frame_hash": "b02d32cbe705acac403767c58ca6da8c1e6bf40de3816db02c1b2299b3f9c678",
+    "seq": 2891,
+    "utc": "2026-11-28T23:50:54.706Z",
+    "tick": 2987,
+    "tick_frame": "17e62eaf6ae0630cfe133709b33cc05c910a12a275c15c4f24008265352349bc",
     "data": {
       "btc_block_height": {
-        "height": 977968
+        "height": 977997
       },
       "btc_usd": {
-        "spot": "59360.305"
+        "spot": "59290.435"
       },
       "fx_usd": {
         "EUR": "0.9136",
@@ -58,35 +58,35 @@
         "CNY": "6.6709"
       },
       "crypto_market": {
-        "total_mcap_usd": "2064710448003",
-        "btc_dominance_pct": "57.8"
+        "total_mcap_usd": "2064306194428",
+        "btc_dominance_pct": "57.7"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 65254
+        "tx_count": 68766
       },
       "earthquakes_past_hour": {
-        "count": 31,
-        "max_mag": "5.2"
+        "count": 11,
+        "max_mag": "3.5"
       },
       "iss": {
-        "lat": "50.620",
-        "lon": "-63.484"
+        "lat": "-50.209",
+        "lon": "67.925"
       },
       "space_weather": {
-        "kp": "3.67",
-        "at": "2026-11-28T15:00:00"
+        "kp": "4.67",
+        "at": "2026-11-28T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 147,
-        "index": "moderate"
+        "gco2_kwh": 81,
+        "index": "low"
       },
       "hn_top": {
-        "id": 50680168,
-        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
+        "id": 50682659,
+        "title": "PocketBase has moved off GitHub"
       },
       "prediction_markets": {
         "top_by_volume": [
@@ -95,12 +95,12 @@
             "yes_price": "0.0015"
           },
           {
-            "question": "Michigan vs. Ohio State",
-            "yes_price": "0.0125"
+            "question": "Magic vs. Wizards",
+            "yes_price": "0.9935"
           },
           {
-            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.0355"
+            "question": "Predict.fun FDV above $1B one day after launch?",
+            "yes_price": "0.4715"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "7bfbce921916c2c5498c875c34c8686ef4f7338a8625e4a3a0c47a40ce6b554b"
+  "input_fingerprint": "26391d95b128eefca96c8c101eb90330d5080db63b25d61a6121fc9ca4b338d8"
 }
