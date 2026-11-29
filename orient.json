@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-11-28T23:50:55.774Z",
+  "generated_utc": "2026-11-29T05:03:00.181Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 2987,
-    "frame_hash": "17e62eaf6ae0630cfe133709b33cc05c910a12a275c15c4f24008265352349bc",
-    "utc": "2026-11-28T23:50:50.969Z"
+    "seq": 2988,
+    "frame_hash": "7eb3a83a70ec0e70bb8d77df394898e53fb9e33a2693ffc90cef1dac4e019668",
+    "utc": "2026-11-29T05:02:55.257Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 2988,
-      "head_frame": "17e62eaf6ae0630cfe133709b33cc05c910a12a275c15c4f24008265352349bc"
+      "count": 2989,
+      "head_frame": "7eb3a83a70ec0e70bb8d77df394898e53fb9e33a2693ffc90cef1dac4e019668"
     },
     "world": {
-      "count": 2892,
-      "head_frame": "b02d32cbe705acac403767c58ca6da8c1e6bf40de3816db02c1b2299b3f9c678"
+      "count": 2893,
+      "head_frame": "c6850f6d4093c9e4a30353c5c5b30f6b097c62f7b98adb6020af8006af74763e"
     },
     "registry": {
       "count": 25,
@@ -39,26 +39,26 @@
     }
   },
   "world": {
-    "frame_hash": "b02d32cbe705acac403767c58ca6da8c1e6bf40de3816db02c1b2299b3f9c678",
-    "seq": 2891,
-    "utc": "2026-11-28T23:50:54.706Z",
-    "tick": 2987,
-    "tick_frame": "17e62eaf6ae0630cfe133709b33cc05c910a12a275c15c4f24008265352349bc",
+    "frame_hash": "c6850f6d4093c9e4a30353c5c5b30f6b097c62f7b98adb6020af8006af74763e",
+    "seq": 2892,
+    "utc": "2026-11-29T05:02:59.153Z",
+    "tick": 2988,
+    "tick_frame": "7eb3a83a70ec0e70bb8d77df394898e53fb9e33a2693ffc90cef1dac4e019668",
     "data": {
       "btc_block_height": {
-        "height": 977997
+        "height": 978026
       },
       "btc_usd": {
-        "spot": "59290.435"
+        "spot": "59303.625"
       },
       "fx_usd": {
         "EUR": "0.9136",
-        "GBP": "0.7630",
-        "JPY": "159.5215",
-        "CNY": "6.6709"
+        "GBP": "0.7631",
+        "JPY": "159.5176",
+        "CNY": "6.6750"
       },
       "crypto_market": {
-        "total_mcap_usd": "2064306194428",
+        "total_mcap_usd": "2061233926585",
         "btc_dominance_pct": "57.7"
       },
       "btc_fees": {
@@ -66,27 +66,27 @@
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 68766
+        "tx_count": 70314
       },
       "earthquakes_past_hour": {
-        "count": 11,
-        "max_mag": "3.5"
+        "count": 17,
+        "max_mag": "5.1"
       },
       "iss": {
-        "lat": "-50.209",
-        "lon": "67.925"
+        "lat": "38.226",
+        "lon": "97.900"
       },
       "space_weather": {
-        "kp": "4.67",
-        "at": "2026-11-28T18:00:00"
+        "kp": "3.0",
+        "at": "2026-11-29T00:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 81,
-        "index": "low"
+        "gco2_kwh": 92,
+        "index": "moderate"
       },
       "hn_top": {
-        "id": 50682659,
-        "title": "PocketBase has moved off GitHub"
+        "id": 50684400,
+        "title": "Attention Kmart shoppers – music played over the store PA"
       },
       "prediction_markets": {
         "top_by_volume": [
@@ -95,12 +95,12 @@
             "yes_price": "0.0015"
           },
           {
-            "question": "Magic vs. Wizards",
-            "yes_price": "0.9935"
+            "question": "Counter-Strike: NIP vs MIBR (BO1) - PGL Major Singapore Stage 2",
+            "yes_price": "0.545"
           },
           {
             "question": "Predict.fun FDV above $1B one day after launch?",
-            "yes_price": "0.4715"
+            "yes_price": "0.4775"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "26391d95b128eefca96c8c101eb90330d5080db63b25d61a6121fc9ca4b338d8"
+  "input_fingerprint": "03181e3f84b53f8e8cc96bb3a6b42ca60e94ead097c99412f36c99fe734de0fa"
 }
