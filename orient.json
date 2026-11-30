@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-11-29T21:45:13.074Z",
+  "generated_utc": "2026-11-30T03:03:52.447Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 2990,
-    "frame_hash": "42adf261fe9eccf80da077aab859af2ab1d24cd46baef62f758617dcdc1cc7d5",
-    "utc": "2026-11-29T21:45:06.530Z"
+    "seq": 2991,
+    "frame_hash": "e7c024dd4a66dbfecb027f9c5d9e28d322043d1e85c52598520be6fc3a02520d",
+    "utc": "2026-11-30T03:03:47.994Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 2991,
-      "head_frame": "42adf261fe9eccf80da077aab859af2ab1d24cd46baef62f758617dcdc1cc7d5"
+      "count": 2992,
+      "head_frame": "e7c024dd4a66dbfecb027f9c5d9e28d322043d1e85c52598520be6fc3a02520d"
     },
     "world": {
-      "count": 2895,
-      "head_frame": "7a3cff9026c2dc3ab117ffd0a131c3baf45e1d05b5f0dbaa4ad1a5c89097f748"
+      "count": 2896,
+      "head_frame": "84bd288971ce3f11ac69632bb6c42f601cf2ab158b033f1b755130eb1d626d48"
     },
     "registry": {
       "count": 25,
@@ -39,68 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "7a3cff9026c2dc3ab117ffd0a131c3baf45e1d05b5f0dbaa4ad1a5c89097f748",
-    "seq": 2894,
-    "utc": "2026-11-29T21:45:11.938Z",
-    "tick": 2990,
-    "tick_frame": "42adf261fe9eccf80da077aab859af2ab1d24cd46baef62f758617dcdc1cc7d5",
+    "frame_hash": "84bd288971ce3f11ac69632bb6c42f601cf2ab158b033f1b755130eb1d626d48",
+    "seq": 2895,
+    "utc": "2026-11-30T03:03:51.267Z",
+    "tick": 2991,
+    "tick_frame": "e7c024dd4a66dbfecb027f9c5d9e28d322043d1e85c52598520be6fc3a02520d",
     "data": {
       "btc_block_height": {
-        "height": 978117
+        "height": 978145
       },
       "btc_usd": {
-        "spot": "59258.565"
+        "spot": "60401.605"
       },
       "fx_usd": {
-        "EUR": "0.9136",
-        "GBP": "0.7631",
-        "JPY": "159.5176",
-        "CNY": "6.6750"
+        "EUR": "0.9143",
+        "GBP": "0.7634",
+        "JPY": "159.5414",
+        "CNY": "6.6639"
       },
       "crypto_market": {
-        "total_mcap_usd": "2037062768022",
-        "btc_dominance_pct": "58.6"
+        "total_mcap_usd": "2066827033003",
+        "btc_dominance_pct": "58.7"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 68843
+        "tx_count": 65822
       },
       "earthquakes_past_hour": {
-        "count": 7,
-        "max_mag": "3.1"
+        "count": 9,
+        "max_mag": "1.8"
       },
       "iss": {
-        "lat": "-17.891",
-        "lon": "150.166"
+        "lat": "35.310",
+        "lon": "-129.985"
       },
       "space_weather": {
-        "kp": "1.33",
-        "at": "2026-11-29T18:00:00"
+        "kp": "1.0",
+        "at": "2026-11-30T00:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 141,
+        "gco2_kwh": 117,
         "index": "moderate"
       },
       "hn_top": {
-        "id": 50690685,
-        "title": "Why I can't sell you a €1 email inbox"
+        "id": 50693649,
+        "title": "Claude and I found a dwarf planet candidate"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
-            "yes_price": "0.435"
-          },
-          {
-            "question": "Ravens vs. Texans",
-            "yes_price": "0.0005"
-          },
-          {
             "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
-            "yes_price": "0.0095"
+            "yes_price": "0.0035"
+          },
+          {
+            "question": "Will PP win the most seats in the 2026 Spanish general election?",
+            "yes_price": "0.999"
+          },
+          {
+            "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
+            "yes_price": "0.9835"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "e30798c0fe5d35649a7e3714584f82bdcb4b7ed0d44766ed257c1777503ab4da"
+  "input_fingerprint": "81d3e8061c1018bc01571d5284da953d1b098282591fbff66ecca05763839064"
 }
