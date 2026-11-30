@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-11-30T03:03:52.447Z",
+  "generated_utc": "2026-11-30T13:30:38.210Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 2991,
-    "frame_hash": "e7c024dd4a66dbfecb027f9c5d9e28d322043d1e85c52598520be6fc3a02520d",
-    "utc": "2026-11-30T03:03:47.994Z"
+    "seq": 2992,
+    "frame_hash": "357bd0ffc0ae9381d928e6ad4559bebf4fac928d844af86eaea47a7594760a0e",
+    "utc": "2026-11-30T13:30:30.346Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 2992,
-      "head_frame": "e7c024dd4a66dbfecb027f9c5d9e28d322043d1e85c52598520be6fc3a02520d"
+      "count": 2993,
+      "head_frame": "357bd0ffc0ae9381d928e6ad4559bebf4fac928d844af86eaea47a7594760a0e"
     },
     "world": {
-      "count": 2896,
-      "head_frame": "84bd288971ce3f11ac69632bb6c42f601cf2ab158b033f1b755130eb1d626d48"
+      "count": 2897,
+      "head_frame": "efbebb9421f306a8db240888b7a17e54a8cf4452dcf3f3a4c68e4bcc2f677302"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "84bd288971ce3f11ac69632bb6c42f601cf2ab158b033f1b755130eb1d626d48",
-    "seq": 2895,
-    "utc": "2026-11-30T03:03:51.267Z",
-    "tick": 2991,
-    "tick_frame": "e7c024dd4a66dbfecb027f9c5d9e28d322043d1e85c52598520be6fc3a02520d",
+    "frame_hash": "efbebb9421f306a8db240888b7a17e54a8cf4452dcf3f3a4c68e4bcc2f677302",
+    "seq": 2896,
+    "utc": "2026-11-30T13:30:37.050Z",
+    "tick": 2992,
+    "tick_frame": "357bd0ffc0ae9381d928e6ad4559bebf4fac928d844af86eaea47a7594760a0e",
     "data": {
       "btc_block_height": {
-        "height": 978145
+        "height": 978199
       },
       "btc_usd": {
-        "spot": "60401.605"
+        "spot": "59556.375"
       },
       "fx_usd": {
         "EUR": "0.9143",
@@ -58,49 +58,49 @@
         "CNY": "6.6639"
       },
       "crypto_market": {
-        "total_mcap_usd": "2066827033003",
-        "btc_dominance_pct": "58.7"
+        "total_mcap_usd": "2046939478079",
+        "btc_dominance_pct": "58.6"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 65822
+        "tx_count": 83204
       },
       "earthquakes_past_hour": {
-        "count": 9,
-        "max_mag": "1.8"
+        "count": 6,
+        "max_mag": "5.2"
       },
       "iss": {
-        "lat": "35.310",
-        "lon": "-129.985"
+        "lat": "31.942",
+        "lon": "-45.966"
       },
       "space_weather": {
-        "kp": "1.0",
-        "at": "2026-11-30T00:00:00"
+        "kp": "1.33",
+        "at": "2026-11-30T09:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 117,
+        "gco2_kwh": 125,
         "index": "moderate"
       },
       "hn_top": {
-        "id": 50693649,
-        "title": "Claude and I found a dwarf planet candidate"
+        "id": 50699217,
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Will Pedro Sánchez be the next Prime Minister of Spain?",
-            "yes_price": "0.0035"
+            "yes_price": "0.0025"
           },
           {
-            "question": "Will PP win the most seats in the 2026 Spanish general election?",
-            "yes_price": "0.999"
+            "question": "Counter-Strike: 100 Thieves vs PVISION (BO3) - PGL Major Singapore Stage 2",
+            "yes_price": "0.875"
           },
           {
-            "question": "Will Alberto Núñez Feijóo be the next Prime Minister of Spain?",
-            "yes_price": "0.9835"
+            "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+            "yes_price": "0.9585"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "81d3e8061c1018bc01571d5284da953d1b098282591fbff66ecca05763839064"
+  "input_fingerprint": "ba3698649f0e82deb486dce817f379290f31e7b2e01fb234d7107d32cfef26e4"
 }
