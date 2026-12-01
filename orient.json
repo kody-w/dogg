@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-01T04:12:51.907Z",
+  "generated_utc": "2026-12-01T22:39:11.786Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 2993,
-    "frame_hash": "84aab58f5c44dcacc435455435f3492fc01275d5a53f17acf914ed940df3ed26",
-    "utc": "2026-12-01T04:12:47.869Z"
+    "seq": 2994,
+    "frame_hash": "63a889023813e466395a164ad5d7d01c8c65f5608bb36e9f78f353296d74ebe7",
+    "utc": "2026-12-01T22:39:06.383Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 2994,
-      "head_frame": "84aab58f5c44dcacc435455435f3492fc01275d5a53f17acf914ed940df3ed26"
+      "count": 2995,
+      "head_frame": "63a889023813e466395a164ad5d7d01c8c65f5608bb36e9f78f353296d74ebe7"
     },
     "world": {
-      "count": 2898,
-      "head_frame": "3a36f69d6574dfc2ce2bf007e53cc9d6578c4cdedae899e4ec745d5ef77682c8"
+      "count": 2899,
+      "head_frame": "38e5c8b356bae5a780f3ef3985f97a4a44d33916248370ad4c19a5c0e9921d2b"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "3a36f69d6574dfc2ce2bf007e53cc9d6578c4cdedae899e4ec745d5ef77682c8",
-    "seq": 2897,
-    "utc": "2026-12-01T04:12:51.118Z",
-    "tick": 2993,
-    "tick_frame": "84aab58f5c44dcacc435455435f3492fc01275d5a53f17acf914ed940df3ed26",
+    "frame_hash": "38e5c8b356bae5a780f3ef3985f97a4a44d33916248370ad4c19a5c0e9921d2b",
+    "seq": 2898,
+    "utc": "2026-12-01T22:39:10.457Z",
+    "tick": 2994,
+    "tick_frame": "63a889023813e466395a164ad5d7d01c8c65f5608bb36e9f78f353296d74ebe7",
     "data": {
       "btc_block_height": {
-        "height": 978275
+        "height": 978390
       },
       "btc_usd": {
-        "spot": "60428.745"
+        "spot": "59846.615"
       },
       "fx_usd": {
         "EUR": "0.9183",
@@ -58,49 +58,49 @@
         "CNY": "6.6676"
       },
       "crypto_market": {
-        "total_mcap_usd": "2104935485033",
-        "btc_dominance_pct": "57.7"
+        "total_mcap_usd": "2095852637267",
+        "btc_dominance_pct": "57.8"
       },
       "btc_fees": {
-        "fastest_sat_vb": 4,
+        "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 88255
+        "tx_count": 75566
       },
       "earthquakes_past_hour": {
-        "count": 11,
-        "max_mag": "4.3"
+        "count": 8,
+        "max_mag": "3.9"
       },
       "iss": {
-        "lat": "-32.237",
-        "lon": "-89.792"
+        "lat": "-9.173",
+        "lon": "-33.402"
       },
       "space_weather": {
-        "kp": "0.67",
-        "at": "2026-12-01T00:00:00"
+        "kp": "1.67",
+        "at": "2026-12-01T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 64,
-        "index": "low"
+        "gco2_kwh": 124,
+        "index": "moderate"
       },
       "hn_top": {
-        "id": 50707834,
-        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)"
+        "id": 50718402,
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Panthers vs. Buccaneers",
-            "yes_price": "0.9995"
-          },
-          {
             "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-            "yes_price": "0.0205"
+            "yes_price": "0.0455"
           },
           {
-            "question": "Will Bitcoin dip to $50,000 by December 31, 2026?",
-            "yes_price": "0.2585"
+            "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+            "yes_price": "0.94"
+          },
+          {
+            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+            "yes_price": "0.0125"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "0e8319ac3deacd631ee5b243f6757664c227142f556de58d31fa72e2cb460ec1"
+  "input_fingerprint": "af788de4af4e321b07bf813ad60715dd4ac08c0956316ec6c91d75b8c34f768f"
 }
