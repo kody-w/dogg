@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-03T19:12:44.920Z",
+  "generated_utc": "2026-12-04T09:55:50.628Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 2996,
-    "frame_hash": "cedc2626996ff65b3156450fc3c7f73efffba67d12888a6d98b9444b5720e080",
-    "utc": "2026-12-03T19:12:37.912Z"
+    "seq": 2997,
+    "frame_hash": "3e295ae449594be6fe252017cf28275b9b922aa615cd4433f6fa6b815c2ae627",
+    "utc": "2026-12-04T09:55:35.904Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 2997,
-      "head_frame": "cedc2626996ff65b3156450fc3c7f73efffba67d12888a6d98b9444b5720e080"
+      "count": 2998,
+      "head_frame": "3e295ae449594be6fe252017cf28275b9b922aa615cd4433f6fa6b815c2ae627"
     },
     "world": {
-      "count": 2901,
-      "head_frame": "a2182cbaa8609ce17a45c4c3bc0f215eb9c7f30374833cb6004bac39f53163d1"
+      "count": 2902,
+      "head_frame": "eaf3502c1ff65e048cfdfdab8bf9828a2ef2ed30b23ee8f7839e4ef556cc8055"
     },
     "registry": {
       "count": 25,
@@ -39,68 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "a2182cbaa8609ce17a45c4c3bc0f215eb9c7f30374833cb6004bac39f53163d1",
-    "seq": 2900,
-    "utc": "2026-12-03T19:12:43.882Z",
-    "tick": 2996,
-    "tick_frame": "cedc2626996ff65b3156450fc3c7f73efffba67d12888a6d98b9444b5720e080",
+    "frame_hash": "eaf3502c1ff65e048cfdfdab8bf9828a2ef2ed30b23ee8f7839e4ef556cc8055",
+    "seq": 2901,
+    "utc": "2026-12-04T09:55:49.746Z",
+    "tick": 2997,
+    "tick_frame": "3e295ae449594be6fe252017cf28275b9b922aa615cd4433f6fa6b815c2ae627",
     "data": {
       "btc_block_height": {
-        "height": 978657
+        "height": 978736
       },
       "btc_usd": {
-        "spot": "51561.395"
+        "spot": "50518.605"
       },
       "fx_usd": {
-        "EUR": "0.9219",
-        "GBP": "0.7683",
-        "JPY": "160.8646",
-        "CNY": "6.6750"
+        "EUR": "0.9241",
+        "GBP": "0.7709",
+        "JPY": "160.7405",
+        "CNY": "6.6735"
       },
       "crypto_market": {
-        "total_mcap_usd": "1893786051678",
-        "btc_dominance_pct": "55.2"
+        "total_mcap_usd": "1815560393105",
+        "btc_dominance_pct": "55.8"
       },
       "btc_fees": {
-        "fastest_sat_vb": 7,
-        "hour_sat_vb": 4
+        "fastest_sat_vb": 5,
+        "hour_sat_vb": 3
       },
       "btc_mempool": {
-        "tx_count": 82769
+        "tx_count": 83737
       },
       "earthquakes_past_hour": {
-        "count": 7,
-        "max_mag": "1.9"
+        "count": 11,
+        "max_mag": "4.9"
       },
       "iss": {
-        "lat": "44.790",
-        "lon": "-51.522"
+        "lat": "-43.026",
+        "lon": "-91.829"
       },
       "space_weather": {
-        "kp": "2.33",
-        "at": "2026-12-03T12:00:00"
+        "kp": "3.33",
+        "at": "2026-12-04T06:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 240,
+        "gco2_kwh": 255,
         "index": "very high"
       },
       "hn_top": {
-        "id": 50749376,
-        "title": "Prelude 9B open European model"
+        "id": 50756729,
+        "title": "Keeping HTTPS Connections Safe in Chrome"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.0125"
-          },
-          {
-            "question": "Dota 2: OG vs DO KONCA (BO3) - DreamLeague Group Stage",
-            "yes_price": "0.9995"
-          },
-          {
-            "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
             "yes_price": "0.0015"
+          },
+          {
+            "question": "Counter-Strike: Natus Vincere vs Vitality (BO3) - PGL Major Singapore Stage 3",
+            "yes_price": "0.195"
+          },
+          {
+            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+            "yes_price": "0.0135"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "539ff2ca1765a32562ba302c39111bc1df8c6e17601ffdc1331d21f463a8b492"
+  "input_fingerprint": "1ffc59725bea26d1baad7938e783ac1290b1466a2ce0efe87b177cb6f214b82d"
 }
