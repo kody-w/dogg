@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-04T18:38:50.309Z",
+  "generated_utc": "2026-12-05T01:23:00.553Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 2998,
-    "frame_hash": "186a425c352bee13e627e9060c02b886a981a5660588e13bc3dadcb7c681cf65",
-    "utc": "2026-12-04T18:38:35.091Z"
+    "seq": 2999,
+    "frame_hash": "41da6099675c885a001ef2525fecd0e1683b7b8300da471f4b04ea0c95c6d707",
+    "utc": "2026-12-05T01:22:49.676Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -28,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 2999,
-      "head_frame": "186a425c352bee13e627e9060c02b886a981a5660588e13bc3dadcb7c681cf65"
+      "count": 3000,
+      "head_frame": "41da6099675c885a001ef2525fecd0e1683b7b8300da471f4b04ea0c95c6d707"
     },
     "world": {
-      "count": 2903,
-      "head_frame": "bdb8e2a773e42b6fa3971c60f76b14d12d3ecfa4bde63aae1e37bf1a8a69101d"
+      "count": 2904,
+      "head_frame": "8ada960a53352e3778e42c875e2702ebf7f522c5f4766cbaae81fbb6908d7e64"
     },
     "registry": {
       "count": 25,
@@ -41,46 +41,46 @@
     }
   },
   "world": {
-    "frame_hash": "bdb8e2a773e42b6fa3971c60f76b14d12d3ecfa4bde63aae1e37bf1a8a69101d",
-    "seq": 2902,
-    "utc": "2026-12-04T18:38:49.274Z",
-    "tick": 2998,
-    "tick_frame": "186a425c352bee13e627e9060c02b886a981a5660588e13bc3dadcb7c681cf65",
+    "frame_hash": "8ada960a53352e3778e42c875e2702ebf7f522c5f4766cbaae81fbb6908d7e64",
+    "seq": 2903,
+    "utc": "2026-12-05T01:22:59.197Z",
+    "tick": 2999,
+    "tick_frame": "41da6099675c885a001ef2525fecd0e1683b7b8300da471f4b04ea0c95c6d707",
     "data": {
       "btc_block_height": {
-        "height": 978776
+        "height": 978817
       },
       "btc_usd": {
-        "spot": "49569.855"
+        "spot": "44553.93"
       },
       "fx_usd": {
-        "EUR": "0.9241",
-        "GBP": "0.7709",
-        "JPY": "160.7405",
-        "CNY": "6.6735"
+        "EUR": "0.9238",
+        "GBP": "0.7707",
+        "JPY": "160.7301",
+        "CNY": "6.6806"
       },
       "crypto_market": {
-        "total_mcap_usd": "1826368602095",
-        "btc_dominance_pct": "54.7"
+        "total_mcap_usd": "1673067521177",
+        "btc_dominance_pct": "53.5"
       },
       "btc_fees": {
-        "fastest_sat_vb": 11,
-        "hour_sat_vb": 8
+        "fastest_sat_vb": 8,
+        "hour_sat_vb": 6
       },
       "btc_mempool": {
-        "tx_count": 92102
+        "tx_count": 91539
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "4.4"
+        "count": 12,
+        "max_mag": "3.2"
       },
       "space_weather": {
-        "kp": "1.67",
-        "at": "2026-12-04T15:00:00"
+        "kp": "2.33",
+        "at": "2026-12-04T21:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 237,
-        "index": "very high"
+        "gco2_kwh": 212,
+        "index": "high"
       },
       "hn_top": {
         "id": 50762585,
@@ -90,15 +90,15 @@
         "top_by_volume": [
           {
             "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.0165"
-          },
-          {
-            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-            "yes_price": "0.0215"
+            "yes_price": "0.0185"
           },
           {
             "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-            "yes_price": "0.9615"
+            "yes_price": "0.9645"
+          },
+          {
+            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+            "yes_price": "0.0145"
           }
         ]
       }
@@ -262,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "dc81edc6fbfb4dfc8ad67b62dcfdd886327d8e1c283951685417cb2a0a296ee4"
+  "input_fingerprint": "b79a16b77dc04922344f53bb368260593a76b8718be7d7084fe65fc6d2ca8323"
 }

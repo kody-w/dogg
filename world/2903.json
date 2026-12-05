@@ -1,0 +1,77 @@
+{
+  "spec": "rapp/1",
+  "kind": "world.snapshot",
+  "stream_id": "world:@kody-w/dogg",
+  "seq": 2903,
+  "utc": "2026-12-05T01:22:59.197Z",
+  "payload": {
+    "tick": 2999,
+    "tick_frame": "41da6099675c885a001ef2525fecd0e1683b7b8300da471f4b04ea0c95c6d707",
+    "fetched_utc": "2026-12-05T01:22:59.197Z",
+    "world": {
+      "btc_block_height": {
+        "height": 978817
+      },
+      "btc_usd": {
+        "spot": "44553.93"
+      },
+      "fx_usd": {
+        "EUR": "0.9238",
+        "GBP": "0.7707",
+        "JPY": "160.7301",
+        "CNY": "6.6806"
+      },
+      "crypto_market": {
+        "total_mcap_usd": "1673067521177",
+        "btc_dominance_pct": "53.5"
+      },
+      "btc_fees": {
+        "fastest_sat_vb": 8,
+        "hour_sat_vb": 6
+      },
+      "btc_mempool": {
+        "tx_count": 91539
+      },
+      "earthquakes_past_hour": {
+        "count": 12,
+        "max_mag": "3.2"
+      },
+      "space_weather": {
+        "kp": "2.33",
+        "at": "2026-12-04T21:00:00"
+      },
+      "grid_carbon_gb": {
+        "gco2_kwh": 212,
+        "index": "high"
+      },
+      "hn_top": {
+        "id": 50762585,
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+      },
+      "prediction_markets": {
+        "top_by_volume": [
+          {
+            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+            "yes_price": "0.0185"
+          },
+          {
+            "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+            "yes_price": "0.9645"
+          },
+          {
+            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+            "yes_price": "0.0145"
+          }
+        ]
+      }
+    },
+    "sources_failed": [
+      "iss"
+    ]
+  },
+  "payload_hash": "1b76f09dde083cd35dab4c294e2aabe8718936f4a3595e878fc65fff3252a393",
+  "prev": "11ef2a6f335fb63ae09fad8172028d3c6cdcd50d92bcbcef28998188194d0d3b",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "8ada960a53352e3778e42c875e2702ebf7f522c5f4766cbaae81fbb6908d7e64"
+}
