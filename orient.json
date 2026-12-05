@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-05T09:27:38.545Z",
+  "generated_utc": "2026-12-05T18:18:49.782Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3000,
-    "frame_hash": "5c212ffc3cb3f633da714c69073ffaf4f1fd016a4140fff5dfaacb002184700f",
-    "utc": "2026-12-05T09:27:31.155Z"
+    "seq": 3001,
+    "frame_hash": "7b555616fc319ff60954b1d6384c09a71272e31cbf99f7a2c94b818e82e205e3",
+    "utc": "2026-12-05T18:18:37.458Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3001,
-      "head_frame": "5c212ffc3cb3f633da714c69073ffaf4f1fd016a4140fff5dfaacb002184700f"
+      "count": 3002,
+      "head_frame": "7b555616fc319ff60954b1d6384c09a71272e31cbf99f7a2c94b818e82e205e3"
     },
     "world": {
-      "count": 2905,
-      "head_frame": "a85b7bbe7ade09738830bbbbcf9ec9e697bfcc67ae7d6074fd929dbd6967af3a"
+      "count": 2906,
+      "head_frame": "9cfb42e17e61958697ce5258fdd93e55ea513e97b9214e42d63bb7f9a9ede864"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "a85b7bbe7ade09738830bbbbcf9ec9e697bfcc67ae7d6074fd929dbd6967af3a",
-    "seq": 2904,
-    "utc": "2026-12-05T09:27:37.187Z",
-    "tick": 3000,
-    "tick_frame": "5c212ffc3cb3f633da714c69073ffaf4f1fd016a4140fff5dfaacb002184700f",
+    "frame_hash": "9cfb42e17e61958697ce5258fdd93e55ea513e97b9214e42d63bb7f9a9ede864",
+    "seq": 2905,
+    "utc": "2026-12-05T18:18:48.758Z",
+    "tick": 3001,
+    "tick_frame": "7b555616fc319ff60954b1d6384c09a71272e31cbf99f7a2c94b818e82e205e3",
     "data": {
       "btc_block_height": {
-        "height": 978859
+        "height": 978916
       },
       "btc_usd": {
-        "spot": "44620.235"
+        "spot": "43846.475"
       },
       "fx_usd": {
         "EUR": "0.9238",
@@ -58,49 +58,49 @@
         "CNY": "6.6806"
       },
       "crypto_market": {
-        "total_mcap_usd": "1640072299331",
-        "btc_dominance_pct": "54.3"
+        "total_mcap_usd": "1660249904066",
+        "btc_dominance_pct": "53.5"
       },
       "btc_fees": {
-        "fastest_sat_vb": 6,
+        "fastest_sat_vb": 3,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 86000
+        "tx_count": 89218
       },
       "earthquakes_past_hour": {
         "count": 8,
-        "max_mag": "2.2"
+        "max_mag": "2.3"
       },
       "iss": {
-        "lat": "10.279",
-        "lon": "-35.101"
+        "lat": "-51.711",
+        "lon": "95.897"
       },
       "space_weather": {
-        "kp": "2.0",
-        "at": "2026-12-05T06:00:00"
+        "kp": "1.0",
+        "at": "2026-12-05T15:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 215,
-        "index": "high"
+        "gco2_kwh": 237,
+        "index": "very high"
       },
       "hn_top": {
-        "id": 50770970,
-        "title": "Google Play Integrity locks out alternative operating systems"
+        "id": 50775641,
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.0175"
+            "question": "Will Satoshi move any Bitcoin in 2026?",
+            "yes_price": "0.395"
           },
           {
-            "question": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
-            "yes_price": "0.9665"
+            "question": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+            "yes_price": "0.021"
           },
           {
-            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-            "yes_price": "0.0125"
+            "question": "Will Manchester United FC win on 2026-12-05?",
+            "yes_price": "0.9755"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "a575128a9ae226221c234d0ab308fdc0f3025fd4ce87e13ff5424cb430f2493d"
+  "input_fingerprint": "dedae88766e57aac8e1e544b2dec31948dae433fa44ccc4d3185d21484e063ac"
 }
