@@ -1,22 +1,20 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-06T16:48:06.467Z",
+  "generated_utc": "2026-12-06T23:01:50.481Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3004,
-    "frame_hash": "6eec07e11e2130b16fd02abc0e630cd3cdf226f8bcbcd5a5db897ed05f93a4fd",
-    "utc": "2026-12-06T16:47:54.834Z"
+    "seq": 3005,
+    "frame_hash": "f0bcaccb5b693055ca0aab677a3e6b8974906b7f8875c888ca3a6c696b1fd5fd",
+    "utc": "2026-12-06T23:01:43.330Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "partial",
+      "state": "current",
       "ticks_behind": 0,
-      "sources_failed": [
-        "iss"
-      ],
+      "sources_failed": [],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -28,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3005,
-      "head_frame": "6eec07e11e2130b16fd02abc0e630cd3cdf226f8bcbcd5a5db897ed05f93a4fd"
+      "count": 3006,
+      "head_frame": "f0bcaccb5b693055ca0aab677a3e6b8974906b7f8875c888ca3a6c696b1fd5fd"
     },
     "world": {
-      "count": 2909,
-      "head_frame": "857bdce25561cf3479949973958433403cbff6cbfeddd073b47c55552ce5f4d3"
+      "count": 2910,
+      "head_frame": "e2eb0c6dff2b555e51b10f3e219adb19e40bac39880f72b7bc737cb396f428c9"
     },
     "registry": {
       "count": 25,
@@ -41,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "857bdce25561cf3479949973958433403cbff6cbfeddd073b47c55552ce5f4d3",
-    "seq": 2908,
-    "utc": "2026-12-06T16:48:05.090Z",
-    "tick": 3004,
-    "tick_frame": "6eec07e11e2130b16fd02abc0e630cd3cdf226f8bcbcd5a5db897ed05f93a4fd",
+    "frame_hash": "e2eb0c6dff2b555e51b10f3e219adb19e40bac39880f72b7bc737cb396f428c9",
+    "seq": 2909,
+    "utc": "2026-12-06T23:01:49.127Z",
+    "tick": 3005,
+    "tick_frame": "f0bcaccb5b693055ca0aab677a3e6b8974906b7f8875c888ca3a6c696b1fd5fd",
     "data": {
       "btc_block_height": {
-        "height": 979033
+        "height": 979074
       },
       "btc_usd": {
-        "spot": "46587.035"
+        "spot": "45811.435"
       },
       "fx_usd": {
         "EUR": "0.9239",
@@ -60,45 +58,49 @@
         "CNY": "6.6859"
       },
       "crypto_market": {
-        "total_mcap_usd": "1723266830057",
-        "btc_dominance_pct": "54.7"
+        "total_mcap_usd": "1720490571821",
+        "btc_dominance_pct": "53.5"
       },
       "btc_fees": {
         "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 82929
+        "tx_count": 78433
       },
       "earthquakes_past_hour": {
-        "count": 7,
-        "max_mag": "1.9"
+        "count": 6,
+        "max_mag": "1.8"
+      },
+      "iss": {
+        "lat": "46.529",
+        "lon": "-132.303"
       },
       "space_weather": {
-        "kp": "2.0",
-        "at": "2026-12-06T12:00:00"
+        "kp": "1.67",
+        "at": "2026-12-06T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 243,
+        "gco2_kwh": 254,
         "index": "very high"
       },
       "hn_top": {
         "id": 50784883,
-        "title": "Tencent solves 65 unsolved math problems with open-weight models and traces"
+        "title": "Making open-source models reliable research assistants for mathematicians"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Will Satoshi move any Bitcoin in 2026?",
-            "yes_price": "0.0395"
+            "yes_price": "0.0455"
           },
           {
-            "question": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
-            "yes_price": "0.0005"
+            "question": "Dolphins vs. Broncos",
+            "yes_price": "0.0025"
           },
           {
-            "question": "Will Real Madrid CF win on 2026-12-06?",
-            "yes_price": "0.305"
+            "question": "Russia military action against an EU country by December 31, 2026?",
+            "yes_price": "0.094"
           }
         ]
       }
@@ -262,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "89a3d535e7e40b026dec930f51051c3e644865b124ba8ba37560e6236cb2455a"
+  "input_fingerprint": "ae5a3e5c43359aeef9a459e1c56fb7a8068401004035ff2c5883709e81b56838"
 }
