@@ -1,20 +1,22 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-06T07:56:33.494Z",
+  "generated_utc": "2026-12-06T16:48:06.467Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3003,
-    "frame_hash": "04c8abe4a4bd038f760d569792102063fa86bd03a266ab4fd35b8bb77b096f9b",
-    "utc": "2026-12-06T07:56:27.355Z"
+    "seq": 3004,
+    "frame_hash": "6eec07e11e2130b16fd02abc0e630cd3cdf226f8bcbcd5a5db897ed05f93a4fd",
+    "utc": "2026-12-06T16:47:54.834Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "current",
+      "state": "partial",
       "ticks_behind": 0,
-      "sources_failed": [],
+      "sources_failed": [
+        "iss"
+      ],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -26,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3004,
-      "head_frame": "04c8abe4a4bd038f760d569792102063fa86bd03a266ab4fd35b8bb77b096f9b"
+      "count": 3005,
+      "head_frame": "6eec07e11e2130b16fd02abc0e630cd3cdf226f8bcbcd5a5db897ed05f93a4fd"
     },
     "world": {
-      "count": 2908,
-      "head_frame": "5a965207c351cae4d0de251200228e35cadaf161b83f959ff6b752b8fbfee14f"
+      "count": 2909,
+      "head_frame": "857bdce25561cf3479949973958433403cbff6cbfeddd073b47c55552ce5f4d3"
     },
     "registry": {
       "count": 25,
@@ -39,17 +41,17 @@
     }
   },
   "world": {
-    "frame_hash": "5a965207c351cae4d0de251200228e35cadaf161b83f959ff6b752b8fbfee14f",
-    "seq": 2907,
-    "utc": "2026-12-06T07:56:32.444Z",
-    "tick": 3003,
-    "tick_frame": "04c8abe4a4bd038f760d569792102063fa86bd03a266ab4fd35b8bb77b096f9b",
+    "frame_hash": "857bdce25561cf3479949973958433403cbff6cbfeddd073b47c55552ce5f4d3",
+    "seq": 2908,
+    "utc": "2026-12-06T16:48:05.090Z",
+    "tick": 3004,
+    "tick_frame": "6eec07e11e2130b16fd02abc0e630cd3cdf226f8bcbcd5a5db897ed05f93a4fd",
     "data": {
       "btc_block_height": {
-        "height": 978987
+        "height": 979033
       },
       "btc_usd": {
-        "spot": "43853.72"
+        "spot": "46587.035"
       },
       "fx_usd": {
         "EUR": "0.9239",
@@ -58,49 +60,45 @@
         "CNY": "6.6859"
       },
       "crypto_market": {
-        "total_mcap_usd": "1664224070197",
-        "btc_dominance_pct": "52.8"
+        "total_mcap_usd": "1723266830057",
+        "btc_dominance_pct": "54.7"
       },
       "btc_fees": {
-        "fastest_sat_vb": 1,
+        "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 75022
+        "tx_count": 82929
       },
       "earthquakes_past_hour": {
-        "count": 13,
-        "max_mag": "4.5"
-      },
-      "iss": {
-        "lat": "-17.932",
-        "lon": "168.663"
+        "count": 7,
+        "max_mag": "1.9"
       },
       "space_weather": {
-        "kp": "2.67",
-        "at": "2026-12-06T03:00:00"
+        "kp": "2.0",
+        "at": "2026-12-06T12:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 260,
+        "gco2_kwh": 243,
         "index": "very high"
       },
       "hn_top": {
-        "id": 50781297,
-        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+        "id": 50784883,
+        "title": "Tencent solves 65 unsolved math problems with open-weight models and traces"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Will Satoshi move any Bitcoin in 2026?",
-            "yes_price": "0.0545"
+            "yes_price": "0.0395"
           },
           {
-            "question": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
-            "yes_price": "0.525"
-          },
-          {
-            "question": "Counter-Strike: NIP vs Legacy - Map 1 Winner",
+            "question": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
             "yes_price": "0.0005"
+          },
+          {
+            "question": "Will Real Madrid CF win on 2026-12-06?",
+            "yes_price": "0.305"
           }
         ]
       }
@@ -264,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "4044a3b37aef2d6f5361f2b9068b323d391b010dc8e908fba31c119f9eff5e73"
+  "input_fingerprint": "89a3d535e7e40b026dec930f51051c3e644865b124ba8ba37560e6236cb2455a"
 }
