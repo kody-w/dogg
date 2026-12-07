@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-07T04:14:06.567Z",
+  "generated_utc": "2026-12-07T15:27:22.538Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3006,
-    "frame_hash": "a4ace338cee4b55ad080d5028bcd6117870029e289144e0ff7e2ea03bf20ecce",
-    "utc": "2026-12-07T04:13:59.695Z"
+    "seq": 3007,
+    "frame_hash": "1ede7384cfbbc46f6c5c34aa59a017c9412cbd10e3b9ec8e215a8e42be174e54",
+    "utc": "2026-12-07T15:27:07.588Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3007,
-      "head_frame": "a4ace338cee4b55ad080d5028bcd6117870029e289144e0ff7e2ea03bf20ecce"
+      "count": 3008,
+      "head_frame": "1ede7384cfbbc46f6c5c34aa59a017c9412cbd10e3b9ec8e215a8e42be174e54"
     },
     "world": {
-      "count": 2911,
-      "head_frame": "eb469d0da5d7006cdfce9d908d38e63f6c3be23c7212c669aff147fb5a393105"
+      "count": 2912,
+      "head_frame": "b57c06e2c6bcb2d7b4d7c92785399fad5f1c218003d8195569545fea9838c6d4"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "eb469d0da5d7006cdfce9d908d38e63f6c3be23c7212c669aff147fb5a393105",
-    "seq": 2910,
-    "utc": "2026-12-07T04:14:05.538Z",
-    "tick": 3006,
-    "tick_frame": "a4ace338cee4b55ad080d5028bcd6117870029e289144e0ff7e2ea03bf20ecce",
+    "frame_hash": "b57c06e2c6bcb2d7b4d7c92785399fad5f1c218003d8195569545fea9838c6d4",
+    "seq": 2911,
+    "utc": "2026-12-07T15:27:21.204Z",
+    "tick": 3007,
+    "tick_frame": "1ede7384cfbbc46f6c5c34aa59a017c9412cbd10e3b9ec8e215a8e42be174e54",
     "data": {
       "btc_block_height": {
-        "height": 979112
+        "height": 979167
       },
       "btc_usd": {
-        "spot": "47112.025"
+        "spot": "47097.845"
       },
       "fx_usd": {
         "EUR": "0.9242",
@@ -58,49 +58,49 @@
         "CNY": "6.6740"
       },
       "crypto_market": {
-        "total_mcap_usd": "1751507291293",
+        "total_mcap_usd": "1755569270369",
         "btc_dominance_pct": "54.1"
       },
       "btc_fees": {
-        "fastest_sat_vb": 1,
-        "hour_sat_vb": 1
+        "fastest_sat_vb": 6,
+        "hour_sat_vb": 4
       },
       "btc_mempool": {
-        "tx_count": 79166
+        "tx_count": 98481
       },
       "earthquakes_past_hour": {
-        "count": 10,
-        "max_mag": "3.2"
+        "count": 13,
+        "max_mag": "2.8"
       },
       "iss": {
-        "lat": "-44.663",
-        "lon": "-104.422"
+        "lat": "-20.739",
+        "lon": "-163.945"
       },
       "space_weather": {
-        "kp": "2.67",
-        "at": "2026-12-07T00:00:00"
+        "kp": "1.0",
+        "at": "2026-12-07T12:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 246,
-        "index": "very high"
+        "gco2_kwh": 218,
+        "index": "high"
       },
       "hn_top": {
-        "id": 50790089,
-        "title": "Anonymous Lean proof of resolution of singularities"
+        "id": 50795676,
+        "title": "Materia-UI: A Final Fantasy VII UI component library"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will Satoshi move any Bitcoin in 2026?",
-            "yes_price": "0.0395"
-          },
-          {
-            "question": "Texans vs. Steelers",
-            "yes_price": "0.0005"
-          },
-          {
             "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.0145"
+            "yes_price": "0.0165"
+          },
+          {
+            "question": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+            "yes_price": "0.0015"
+          },
+          {
+            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+            "yes_price": "0.0025"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "a60862784c0815d722208dc5ee1c3184d8ef7da8ddc7712240f6156e411fb860"
+  "input_fingerprint": "0f8792a4f13001b83e6c09d5d6e0795168cac9f1735b1a4ada8aa68ca593ee03"
 }
