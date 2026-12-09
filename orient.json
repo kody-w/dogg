@@ -1,22 +1,20 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-08T15:56:15.229Z",
+  "generated_utc": "2026-12-09T01:37:57.305Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3009,
-    "frame_hash": "977d74c0796f701af87217cdf19ac9ce3f395a1520d12d40d65975ecb77f8fd8",
-    "utc": "2026-12-08T15:56:00.708Z"
+    "seq": 3010,
+    "frame_hash": "d222cd82503da823c2243ad5b5c504f1574978251df774c54223fc4599ba9dae",
+    "utc": "2026-12-09T01:37:48.813Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "partial",
+      "state": "current",
       "ticks_behind": 0,
-      "sources_failed": [
-        "iss"
-      ],
+      "sources_failed": [],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -28,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3010,
-      "head_frame": "977d74c0796f701af87217cdf19ac9ce3f395a1520d12d40d65975ecb77f8fd8"
+      "count": 3011,
+      "head_frame": "d222cd82503da823c2243ad5b5c504f1574978251df774c54223fc4599ba9dae"
     },
     "world": {
-      "count": 2914,
-      "head_frame": "6b30277e788c353ca3ccfa186437f8f53cbd9da007993c1067d61c582a1faa52"
+      "count": 2915,
+      "head_frame": "c58099654af47d6c50a123c29aaeb57bda35d65a9b0e064f75146a2d65132746"
     },
     "registry": {
       "count": 25,
@@ -41,64 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "6b30277e788c353ca3ccfa186437f8f53cbd9da007993c1067d61c582a1faa52",
-    "seq": 2913,
-    "utc": "2026-12-08T15:56:14.169Z",
-    "tick": 3009,
-    "tick_frame": "977d74c0796f701af87217cdf19ac9ce3f395a1520d12d40d65975ecb77f8fd8",
+    "frame_hash": "c58099654af47d6c50a123c29aaeb57bda35d65a9b0e064f75146a2d65132746",
+    "seq": 2914,
+    "utc": "2026-12-09T01:37:56.196Z",
+    "tick": 3010,
+    "tick_frame": "d222cd82503da823c2243ad5b5c504f1574978251df774c54223fc4599ba9dae",
     "data": {
       "btc_block_height": {
-        "height": 979297
+        "height": 979353
       },
       "btc_usd": {
-        "spot": "46594.01"
+        "spot": "47398.065"
       },
       "fx_usd": {
-        "EUR": "0.9203",
-        "GBP": "0.7696",
-        "JPY": "160.3571",
-        "CNY": "6.6797"
+        "EUR": "0.9207",
+        "GBP": "0.7689",
+        "JPY": "160.6618",
+        "CNY": "6.6849"
       },
       "crypto_market": {
-        "total_mcap_usd": "1732771961084",
-        "btc_dominance_pct": "54.2"
+        "total_mcap_usd": "1751376116468",
+        "btc_dominance_pct": "54.4"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
-        "hour_sat_vb": 1
+        "fastest_sat_vb": 5,
+        "hour_sat_vb": 3
       },
       "btc_mempool": {
-        "tx_count": 87931
+        "tx_count": 82791
       },
       "earthquakes_past_hour": {
-        "count": 8,
-        "max_mag": "2.4"
+        "count": 9,
+        "max_mag": "2.8"
+      },
+      "iss": {
+        "lat": "2.712",
+        "lon": "54.435"
       },
       "space_weather": {
-        "kp": "1.67",
-        "at": "2026-12-08T12:00:00"
+        "kp": "0.67",
+        "at": "2026-12-08T21:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 213,
-        "index": "high"
+        "gco2_kwh": 110,
+        "index": "moderate"
       },
       "hn_top": {
-        "id": 50807594,
-        "title": "HashiCorp Has Been Breached"
+        "id": 50810966,
+        "title": "Nano Banana 3"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.0125"
-          },
-          {
-            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-            "yes_price": "0.002"
+            "yes_price": "0.009"
           },
           {
             "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
             "yes_price": "0.0085"
+          },
+          {
+            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+            "yes_price": "0.0015"
           }
         ]
       }
@@ -262,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "2728dff0c6b4829930236e87d46af2ee1189cbe9f0a64e55fe1d6c2e465811b8"
+  "input_fingerprint": "3653012b9ef53fd31ed7d458d599f531b01941698d9431d91daa3b23602578bd"
 }
