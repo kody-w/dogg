@@ -1,20 +1,22 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-09T01:37:57.305Z",
+  "generated_utc": "2026-12-09T13:38:41.018Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3010,
-    "frame_hash": "d222cd82503da823c2243ad5b5c504f1574978251df774c54223fc4599ba9dae",
-    "utc": "2026-12-09T01:37:48.813Z"
+    "seq": 3011,
+    "frame_hash": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4",
+    "utc": "2026-12-09T13:38:30.289Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "current",
+      "state": "partial",
       "ticks_behind": 0,
-      "sources_failed": [],
+      "sources_failed": [
+        "iss"
+      ],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -26,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3011,
-      "head_frame": "d222cd82503da823c2243ad5b5c504f1574978251df774c54223fc4599ba9dae"
+      "count": 3012,
+      "head_frame": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4"
     },
     "world": {
-      "count": 2915,
-      "head_frame": "c58099654af47d6c50a123c29aaeb57bda35d65a9b0e064f75146a2d65132746"
+      "count": 2916,
+      "head_frame": "d7f9fa4fd3d5042312ac81eb37386d48fff5f35be8b34a45d5e8969d3ef48ae8"
     },
     "registry": {
       "count": 25,
@@ -39,17 +41,17 @@
     }
   },
   "world": {
-    "frame_hash": "c58099654af47d6c50a123c29aaeb57bda35d65a9b0e064f75146a2d65132746",
-    "seq": 2914,
-    "utc": "2026-12-09T01:37:56.196Z",
-    "tick": 3010,
-    "tick_frame": "d222cd82503da823c2243ad5b5c504f1574978251df774c54223fc4599ba9dae",
+    "frame_hash": "d7f9fa4fd3d5042312ac81eb37386d48fff5f35be8b34a45d5e8969d3ef48ae8",
+    "seq": 2915,
+    "utc": "2026-12-09T13:38:39.658Z",
+    "tick": 3011,
+    "tick_frame": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4",
     "data": {
       "btc_block_height": {
-        "height": 979353
+        "height": 979430
       },
       "btc_usd": {
-        "spot": "47398.065"
+        "spot": "49774.625"
       },
       "fx_usd": {
         "EUR": "0.9207",
@@ -58,49 +60,45 @@
         "CNY": "6.6849"
       },
       "crypto_market": {
-        "total_mcap_usd": "1751376116468",
-        "btc_dominance_pct": "54.4"
+        "total_mcap_usd": "1816845462348",
+        "btc_dominance_pct": "55.1"
       },
       "btc_fees": {
-        "fastest_sat_vb": 5,
-        "hour_sat_vb": 3
+        "fastest_sat_vb": 3,
+        "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 82791
+        "tx_count": 79693
       },
       "earthquakes_past_hour": {
-        "count": 9,
-        "max_mag": "2.8"
-      },
-      "iss": {
-        "lat": "2.712",
-        "lon": "54.435"
+        "count": 7,
+        "max_mag": "2.5"
       },
       "space_weather": {
-        "kp": "0.67",
-        "at": "2026-12-08T21:00:00"
+        "kp": "1.67",
+        "at": "2026-12-09T09:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 110,
-        "index": "moderate"
+        "gco2_kwh": 182,
+        "index": "high"
       },
       "hn_top": {
-        "id": 50810966,
-        "title": "Nano Banana 3"
+        "id": 50818064,
+        "title": "Anneal – Formal verification for Rust programs in Lean 4"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.009"
-          },
-          {
-            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-            "yes_price": "0.0085"
+            "yes_price": "0.0165"
           },
           {
             "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
             "yes_price": "0.0015"
+          },
+          {
+            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+            "yes_price": "0.0085"
           }
         ]
       }
@@ -264,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "3653012b9ef53fd31ed7d458d599f531b01941698d9431d91daa3b23602578bd"
+  "input_fingerprint": "ed46a2f568cb965d8346a0f254da8700b14e6e31714b5887b566a33d1da9bb4a"
 }

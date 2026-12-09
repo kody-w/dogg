@@ -1,0 +1,77 @@
+{
+  "spec": "rapp/1",
+  "kind": "world.snapshot",
+  "stream_id": "world:@kody-w/dogg",
+  "seq": 2915,
+  "utc": "2026-12-09T13:38:39.658Z",
+  "payload": {
+    "tick": 3011,
+    "tick_frame": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4",
+    "fetched_utc": "2026-12-09T13:38:39.657Z",
+    "world": {
+      "btc_block_height": {
+        "height": 979430
+      },
+      "btc_usd": {
+        "spot": "49774.625"
+      },
+      "fx_usd": {
+        "EUR": "0.9207",
+        "GBP": "0.7689",
+        "JPY": "160.6618",
+        "CNY": "6.6849"
+      },
+      "crypto_market": {
+        "total_mcap_usd": "1816845462348",
+        "btc_dominance_pct": "55.1"
+      },
+      "btc_fees": {
+        "fastest_sat_vb": 3,
+        "hour_sat_vb": 1
+      },
+      "btc_mempool": {
+        "tx_count": 79693
+      },
+      "earthquakes_past_hour": {
+        "count": 7,
+        "max_mag": "2.5"
+      },
+      "space_weather": {
+        "kp": "1.67",
+        "at": "2026-12-09T09:00:00"
+      },
+      "grid_carbon_gb": {
+        "gco2_kwh": 182,
+        "index": "high"
+      },
+      "hn_top": {
+        "id": 50818064,
+        "title": "Anneal – Formal verification for Rust programs in Lean 4"
+      },
+      "prediction_markets": {
+        "top_by_volume": [
+          {
+            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+            "yes_price": "0.0165"
+          },
+          {
+            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+            "yes_price": "0.0015"
+          },
+          {
+            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+            "yes_price": "0.0085"
+          }
+        ]
+      }
+    },
+    "sources_failed": [
+      "iss"
+    ]
+  },
+  "payload_hash": "c7612e3a54349edc113ad7e26c9a73ef49ff41f0e22aeffda3bdc2df7db576ad",
+  "prev": "fbf93937f388254d69d010e0ef14d931acfdc1eed6fa4099d437b030917e6012",
+  "prev_wave": null,
+  "sig": null,
+  "frame_hash": "d7f9fa4fd3d5042312ac81eb37386d48fff5f35be8b34a45d5e8969d3ef48ae8"
+}
