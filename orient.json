@@ -1,20 +1,22 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-10T04:36:10.497Z",
+  "generated_utc": "2026-12-10T20:13:32.955Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3012,
-    "frame_hash": "9f6c58926c5f9d7b26ca9f1a0c53ef6dd31a4764b6da3af5c0c5ba25c1c3e8d3",
-    "utc": "2026-12-10T04:36:03.573Z"
+    "seq": 3013,
+    "frame_hash": "da557bbed918b95e5ca83000bcb0b927cd48bf4e20627a2f83c1b69b47fd4a51",
+    "utc": "2026-12-10T20:13:20.661Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "current",
+      "state": "partial",
       "ticks_behind": 0,
-      "sources_failed": [],
+      "sources_failed": [
+        "iss"
+      ],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -26,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3013,
-      "head_frame": "9f6c58926c5f9d7b26ca9f1a0c53ef6dd31a4764b6da3af5c0c5ba25c1c3e8d3"
+      "count": 3014,
+      "head_frame": "da557bbed918b95e5ca83000bcb0b927cd48bf4e20627a2f83c1b69b47fd4a51"
     },
     "world": {
-      "count": 2917,
-      "head_frame": "038c4b198f6f1bff20f839aab16ae30b92041d931d0aa712f8fa739aa6ff3e26"
+      "count": 2918,
+      "head_frame": "bc6dc867898218e299eb45ce755f88111dced45b8312a4e2bea91ec69953b4f1"
     },
     "registry": {
       "count": 25,
@@ -39,17 +41,17 @@
     }
   },
   "world": {
-    "frame_hash": "038c4b198f6f1bff20f839aab16ae30b92041d931d0aa712f8fa739aa6ff3e26",
-    "seq": 2916,
-    "utc": "2026-12-10T04:36:09.128Z",
-    "tick": 3012,
-    "tick_frame": "9f6c58926c5f9d7b26ca9f1a0c53ef6dd31a4764b6da3af5c0c5ba25c1c3e8d3",
+    "frame_hash": "bc6dc867898218e299eb45ce755f88111dced45b8312a4e2bea91ec69953b4f1",
+    "seq": 2917,
+    "utc": "2026-12-10T20:13:31.565Z",
+    "tick": 3013,
+    "tick_frame": "da557bbed918b95e5ca83000bcb0b927cd48bf4e20627a2f83c1b69b47fd4a51",
     "data": {
       "btc_block_height": {
-        "height": 979509
+        "height": 979597
       },
       "btc_usd": {
-        "spot": "48952.175"
+        "spot": "47474.675"
       },
       "fx_usd": {
         "EUR": "0.9191",
@@ -58,49 +60,45 @@
         "CNY": "6.6856"
       },
       "crypto_market": {
-        "total_mcap_usd": "1796073187472",
-        "btc_dominance_pct": "54.7"
+        "total_mcap_usd": "1764633161522",
+        "btc_dominance_pct": "54.3"
       },
       "btc_fees": {
-        "fastest_sat_vb": 1,
+        "fastest_sat_vb": 3,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 82791
+        "tx_count": 81508
       },
       "earthquakes_past_hour": {
-        "count": 5,
-        "max_mag": "3.4"
-      },
-      "iss": {
-        "lat": "17.385",
-        "lon": "166.797"
+        "count": 10,
+        "max_mag": "2.7"
       },
       "space_weather": {
         "kp": "2.0",
-        "at": "2026-12-10T00:00:00"
+        "at": "2026-12-10T15:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 43,
-        "index": "low"
+        "gco2_kwh": 118,
+        "index": "moderate"
       },
       "hn_top": {
-        "id": 50832741,
-        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
+        "id": 50841026,
+        "title": "Gemini Transcribe 1"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-            "yes_price": "0.835"
+            "question": "Dota 2: Natus Vincere vs Team Liquid - Game 1 Winner",
+            "yes_price": "0.9995"
+          },
+          {
+            "question": "Dota 2: Natus Vincere vs Team Liquid - Game 2 Winner",
+            "yes_price": "0.0005"
           },
           {
             "question": "Will the Iranian regime fall before 2027?",
-            "yes_price": "0.011"
-          },
-          {
-            "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-            "yes_price": "0.0225"
+            "yes_price": "0.0105"
           }
         ]
       }
@@ -264,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "d31ccbbccc2094b944e87c931266c7355f3a22ae8a84951fed88ffdd149f6d25"
+  "input_fingerprint": "b1eb712fb3e818cef0f75a82a65c163e913fdf602ba67bb40fd4e3f6c0d6e678"
 }
