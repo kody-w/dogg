@@ -1,22 +1,20 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-09T13:38:41.018Z",
+  "generated_utc": "2026-12-10T04:36:10.497Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3011,
-    "frame_hash": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4",
-    "utc": "2026-12-09T13:38:30.289Z"
+    "seq": 3012,
+    "frame_hash": "9f6c58926c5f9d7b26ca9f1a0c53ef6dd31a4764b6da3af5c0c5ba25c1c3e8d3",
+    "utc": "2026-12-10T04:36:03.573Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "partial",
+      "state": "current",
       "ticks_behind": 0,
-      "sources_failed": [
-        "iss"
-      ],
+      "sources_failed": [],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -28,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3012,
-      "head_frame": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4"
+      "count": 3013,
+      "head_frame": "9f6c58926c5f9d7b26ca9f1a0c53ef6dd31a4764b6da3af5c0c5ba25c1c3e8d3"
     },
     "world": {
-      "count": 2916,
-      "head_frame": "d7f9fa4fd3d5042312ac81eb37386d48fff5f35be8b34a45d5e8969d3ef48ae8"
+      "count": 2917,
+      "head_frame": "038c4b198f6f1bff20f839aab16ae30b92041d931d0aa712f8fa739aa6ff3e26"
     },
     "registry": {
       "count": 25,
@@ -41,64 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "d7f9fa4fd3d5042312ac81eb37386d48fff5f35be8b34a45d5e8969d3ef48ae8",
-    "seq": 2915,
-    "utc": "2026-12-09T13:38:39.658Z",
-    "tick": 3011,
-    "tick_frame": "2a82d6323e69edfc51704a2593d186afb27d288b1a1d49bc6e593bb8384f68e4",
+    "frame_hash": "038c4b198f6f1bff20f839aab16ae30b92041d931d0aa712f8fa739aa6ff3e26",
+    "seq": 2916,
+    "utc": "2026-12-10T04:36:09.128Z",
+    "tick": 3012,
+    "tick_frame": "9f6c58926c5f9d7b26ca9f1a0c53ef6dd31a4764b6da3af5c0c5ba25c1c3e8d3",
     "data": {
       "btc_block_height": {
-        "height": 979430
+        "height": 979509
       },
       "btc_usd": {
-        "spot": "49774.625"
+        "spot": "48952.175"
       },
       "fx_usd": {
-        "EUR": "0.9207",
-        "GBP": "0.7689",
-        "JPY": "160.6618",
-        "CNY": "6.6849"
+        "EUR": "0.9191",
+        "GBP": "0.7667",
+        "JPY": "161.1170",
+        "CNY": "6.6856"
       },
       "crypto_market": {
-        "total_mcap_usd": "1816845462348",
-        "btc_dominance_pct": "55.1"
+        "total_mcap_usd": "1796073187472",
+        "btc_dominance_pct": "54.7"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 79693
+        "tx_count": 82791
       },
       "earthquakes_past_hour": {
-        "count": 7,
-        "max_mag": "2.5"
+        "count": 5,
+        "max_mag": "3.4"
+      },
+      "iss": {
+        "lat": "17.385",
+        "lon": "166.797"
       },
       "space_weather": {
-        "kp": "1.67",
-        "at": "2026-12-09T09:00:00"
+        "kp": "2.0",
+        "at": "2026-12-10T00:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 182,
-        "index": "high"
+        "gco2_kwh": 43,
+        "index": "low"
       },
       "hn_top": {
-        "id": 50818064,
-        "title": "Anneal – Formal verification for Rust programs in Lean 4"
+        "id": 50832741,
+        "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
-            "yes_price": "0.0165"
+            "question": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+            "yes_price": "0.835"
           },
           {
-            "question": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
-            "yes_price": "0.0015"
+            "question": "Will the Iranian regime fall before 2027?",
+            "yes_price": "0.011"
           },
           {
-            "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
-            "yes_price": "0.0085"
+            "question": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+            "yes_price": "0.0225"
           }
         ]
       }
@@ -262,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "ed46a2f568cb965d8346a0f254da8700b14e6e31714b5887b566a33d1da9bb4a"
+  "input_fingerprint": "d31ccbbccc2094b944e87c931266c7355f3a22ae8a84951fed88ffdd149f6d25"
 }
