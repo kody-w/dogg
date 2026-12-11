@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-10T20:13:32.955Z",
+  "generated_utc": "2026-12-11T10:16:08.842Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3013,
-    "frame_hash": "da557bbed918b95e5ca83000bcb0b927cd48bf4e20627a2f83c1b69b47fd4a51",
-    "utc": "2026-12-10T20:13:20.661Z"
+    "seq": 3014,
+    "frame_hash": "91ccaf8ca58f2ab1d4a67351b6471dd8f976e00eb8d3fbde2331a775bb87cc69",
+    "utc": "2026-12-11T10:15:56.558Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -28,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3014,
-      "head_frame": "da557bbed918b95e5ca83000bcb0b927cd48bf4e20627a2f83c1b69b47fd4a51"
+      "count": 3015,
+      "head_frame": "91ccaf8ca58f2ab1d4a67351b6471dd8f976e00eb8d3fbde2331a775bb87cc69"
     },
     "world": {
-      "count": 2918,
-      "head_frame": "bc6dc867898218e299eb45ce755f88111dced45b8312a4e2bea91ec69953b4f1"
+      "count": 2919,
+      "head_frame": "9380d0311db243321b468d74735d7b7ba0b6523a78de7d93fa606cc0273fb220"
     },
     "registry": {
       "count": 25,
@@ -41,64 +41,64 @@
     }
   },
   "world": {
-    "frame_hash": "bc6dc867898218e299eb45ce755f88111dced45b8312a4e2bea91ec69953b4f1",
-    "seq": 2917,
-    "utc": "2026-12-10T20:13:31.565Z",
-    "tick": 3013,
-    "tick_frame": "da557bbed918b95e5ca83000bcb0b927cd48bf4e20627a2f83c1b69b47fd4a51",
+    "frame_hash": "9380d0311db243321b468d74735d7b7ba0b6523a78de7d93fa606cc0273fb220",
+    "seq": 2918,
+    "utc": "2026-12-11T10:16:07.649Z",
+    "tick": 3014,
+    "tick_frame": "91ccaf8ca58f2ab1d4a67351b6471dd8f976e00eb8d3fbde2331a775bb87cc69",
     "data": {
       "btc_block_height": {
-        "height": 979597
+        "height": 979674
       },
       "btc_usd": {
-        "spot": "47474.675"
+        "spot": "46928.385"
       },
       "fx_usd": {
-        "EUR": "0.9191",
-        "GBP": "0.7667",
-        "JPY": "161.1170",
-        "CNY": "6.6856"
+        "EUR": "0.9254",
+        "GBP": "0.7709",
+        "JPY": "161.4292",
+        "CNY": "6.6882"
       },
       "crypto_market": {
-        "total_mcap_usd": "1764633161522",
-        "btc_dominance_pct": "54.3"
+        "total_mcap_usd": "1716336351721",
+        "btc_dominance_pct": "55.0"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
+        "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 81508
+        "tx_count": 76879
       },
       "earthquakes_past_hour": {
-        "count": 10,
+        "count": 9,
         "max_mag": "2.7"
       },
       "space_weather": {
-        "kp": "2.0",
-        "at": "2026-12-10T15:00:00"
+        "kp": "0.67",
+        "at": "2026-12-11T06:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 118,
-        "index": "moderate"
+        "gco2_kwh": 180,
+        "index": "high"
       },
       "hn_top": {
-        "id": 50841026,
-        "title": "Gemini Transcribe 1"
+        "id": 50848787,
+        "title": "Is your son an open source AI hacker?"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Dota 2: Natus Vincere vs Team Liquid - Game 1 Winner",
-            "yes_price": "0.9995"
+            "question": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+            "yes_price": "0.385"
           },
           {
-            "question": "Dota 2: Natus Vincere vs Team Liquid - Game 2 Winner",
-            "yes_price": "0.0005"
+            "question": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+            "yes_price": "0.505"
           },
           {
-            "question": "Will the Iranian regime fall before 2027?",
-            "yes_price": "0.0105"
+            "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+            "yes_price": "0.315"
           }
         ]
       }
@@ -262,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "b1eb712fb3e818cef0f75a82a65c163e913fdf602ba67bb40fd4e3f6c0d6e678"
+  "input_fingerprint": "041afc2559a27461921e939fc708c697f0703e53718f2d48594178cc1f27c2e0"
 }
