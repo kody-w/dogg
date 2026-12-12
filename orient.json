@@ -1,22 +1,20 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-11T10:16:08.842Z",
+  "generated_utc": "2026-12-12T03:33:06.049Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3014,
-    "frame_hash": "91ccaf8ca58f2ab1d4a67351b6471dd8f976e00eb8d3fbde2331a775bb87cc69",
-    "utc": "2026-12-11T10:15:56.558Z"
+    "seq": 3015,
+    "frame_hash": "9d039ba76db1c1d12912b3c15fad9f4a63682ba1aa16cee890d3b85d6692ffbb",
+    "utc": "2026-12-12T03:32:59.399Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "partial",
+      "state": "current",
       "ticks_behind": 0,
-      "sources_failed": [
-        "iss"
-      ],
+      "sources_failed": [],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -28,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3015,
-      "head_frame": "91ccaf8ca58f2ab1d4a67351b6471dd8f976e00eb8d3fbde2331a775bb87cc69"
+      "count": 3016,
+      "head_frame": "9d039ba76db1c1d12912b3c15fad9f4a63682ba1aa16cee890d3b85d6692ffbb"
     },
     "world": {
-      "count": 2919,
-      "head_frame": "9380d0311db243321b468d74735d7b7ba0b6523a78de7d93fa606cc0273fb220"
+      "count": 2920,
+      "head_frame": "fb3295fa97e5f53363909f8b609f48419d0a274540c94679ec95e8dd320a214c"
     },
     "registry": {
       "count": 25,
@@ -41,64 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "9380d0311db243321b468d74735d7b7ba0b6523a78de7d93fa606cc0273fb220",
-    "seq": 2918,
-    "utc": "2026-12-11T10:16:07.649Z",
-    "tick": 3014,
-    "tick_frame": "91ccaf8ca58f2ab1d4a67351b6471dd8f976e00eb8d3fbde2331a775bb87cc69",
+    "frame_hash": "fb3295fa97e5f53363909f8b609f48419d0a274540c94679ec95e8dd320a214c",
+    "seq": 2919,
+    "utc": "2026-12-12T03:33:04.680Z",
+    "tick": 3015,
+    "tick_frame": "9d039ba76db1c1d12912b3c15fad9f4a63682ba1aa16cee890d3b85d6692ffbb",
     "data": {
       "btc_block_height": {
-        "height": 979674
+        "height": 979746
       },
       "btc_usd": {
-        "spot": "46928.385"
+        "spot": "47411.735"
       },
       "fx_usd": {
-        "EUR": "0.9254",
-        "GBP": "0.7709",
-        "JPY": "161.4292",
-        "CNY": "6.6882"
+        "EUR": "0.9265",
+        "GBP": "0.7739",
+        "JPY": "161.3244",
+        "CNY": "6.6920"
       },
       "crypto_market": {
-        "total_mcap_usd": "1716336351721",
-        "btc_dominance_pct": "55.0"
+        "total_mcap_usd": "1755511736014",
+        "btc_dominance_pct": "54.3"
       },
       "btc_fees": {
-        "fastest_sat_vb": 2,
+        "fastest_sat_vb": 4,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 76879
+        "tx_count": 86780
       },
       "earthquakes_past_hour": {
-        "count": 9,
-        "max_mag": "2.7"
+        "count": 4,
+        "max_mag": "2.3"
+      },
+      "iss": {
+        "lat": "-50.860",
+        "lon": "-70.122"
       },
       "space_weather": {
-        "kp": "0.67",
-        "at": "2026-12-11T06:00:00"
+        "kp": "2.33",
+        "at": "2026-12-12T00:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 180,
+        "gco2_kwh": 209,
         "index": "high"
       },
       "hn_top": {
-        "id": 50848787,
-        "title": "Is your son an open source AI hacker?"
+        "id": 50857431,
+        "title": "GPT-6.3 Astra"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
-            "yes_price": "0.385"
+            "question": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+            "yes_price": "0.0005"
           },
           {
-            "question": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-            "yes_price": "0.505"
+            "question": "Spurs vs. Celtics",
+            "yes_price": "0.005"
           },
           {
-            "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
-            "yes_price": "0.315"
+            "question": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+            "yes_price": "0.185"
           }
         ]
       }
@@ -262,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "041afc2559a27461921e939fc708c697f0703e53718f2d48594178cc1f27c2e0"
+  "input_fingerprint": "8914e23b0a335409063b494e3d996df27569465927e3b349ef176b23c46b8b5c"
 }
