@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-13T07:51:29.180Z",
+  "generated_utc": "2026-12-13T23:24:41.051Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3017,
-    "frame_hash": "7a307047617d181950aa90b608211ba5caec3e503b477681c1ebfd5e44482b5e",
-    "utc": "2026-12-13T07:51:21.760Z"
+    "seq": 3018,
+    "frame_hash": "cc5ce8906ff26d438cc8ee6e8a3ced892b0d8a06b8cf1d222829f8eea4740eb7",
+    "utc": "2026-12-13T23:24:35.590Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3018,
-      "head_frame": "7a307047617d181950aa90b608211ba5caec3e503b477681c1ebfd5e44482b5e"
+      "count": 3019,
+      "head_frame": "cc5ce8906ff26d438cc8ee6e8a3ced892b0d8a06b8cf1d222829f8eea4740eb7"
     },
     "world": {
-      "count": 2922,
-      "head_frame": "c812853568ef1e2a7d1afce3c99476d512478d2829abe8d00c444678d9190ef2"
+      "count": 2923,
+      "head_frame": "3da31c11ca1b11683ff45664acc741e0ab7d853926f78c88d2bee642a97c115b"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "c812853568ef1e2a7d1afce3c99476d512478d2829abe8d00c444678d9190ef2",
-    "seq": 2921,
-    "utc": "2026-12-13T07:51:28.044Z",
-    "tick": 3017,
-    "tick_frame": "7a307047617d181950aa90b608211ba5caec3e503b477681c1ebfd5e44482b5e",
+    "frame_hash": "3da31c11ca1b11683ff45664acc741e0ab7d853926f78c88d2bee642a97c115b",
+    "seq": 2922,
+    "utc": "2026-12-13T23:24:40.170Z",
+    "tick": 3018,
+    "tick_frame": "cc5ce8906ff26d438cc8ee6e8a3ced892b0d8a06b8cf1d222829f8eea4740eb7",
     "data": {
       "btc_block_height": {
-        "height": 979947
+        "height": 980051
       },
       "btc_usd": {
-        "spot": "48592.125"
+        "spot": "47668.645"
       },
       "fx_usd": {
         "EUR": "0.9265",
@@ -58,49 +58,49 @@
         "CNY": "6.6956"
       },
       "crypto_market": {
-        "total_mcap_usd": "1789959259709",
-        "btc_dominance_pct": "54.6"
+        "total_mcap_usd": "1736173935659",
+        "btc_dominance_pct": "55.2"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 81104
+        "tx_count": 78071
       },
       "earthquakes_past_hour": {
-        "count": 11,
-        "max_mag": "3.5"
+        "count": 9,
+        "max_mag": "2.3"
       },
       "iss": {
-        "lat": "18.716",
-        "lon": "-50.916"
+        "lat": "31.961",
+        "lon": "85.885"
       },
       "space_weather": {
-        "kp": "0.33",
-        "at": "2026-12-13T03:00:00"
+        "kp": "0.67",
+        "at": "2026-12-13T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 77,
-        "index": "low"
+        "gco2_kwh": 106,
+        "index": "moderate"
       },
       "hn_top": {
-        "id": 50873078,
-        "title": "Memory safe C and C++, checked at compile time"
+        "id": 50880229,
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
-            "yes_price": "0.435"
-          },
-          {
-            "question": "Counter-Strike: G2 vs THE ONE - Map 1 Winner",
+            "question": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
             "yes_price": "0.0005"
           },
           {
-            "question": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
-            "yes_price": "0.655"
+            "question": "Pistons vs. Pacers",
+            "yes_price": "0.325"
+          },
+          {
+            "question": "Chargers vs. Raiders",
+            "yes_price": "0.895"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "bbfa6badfa314212d7ce35be6ce73bb981e1cee65118d3413d8630ec4b9c1dd4"
+  "input_fingerprint": "9b598b773b52b76b2e2aaf602afdf6f5cc11d53f77c5f683b7e22022efd2f18f"
 }
