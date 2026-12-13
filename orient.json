@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-12T18:56:08.565Z",
+  "generated_utc": "2026-12-13T07:51:29.180Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3016,
-    "frame_hash": "4edc541c486d40956a91f3244b3399a11fbf8ccf06c2c9f144bd60e82e8f2763",
-    "utc": "2026-12-12T18:55:56.605Z"
+    "seq": 3017,
+    "frame_hash": "7a307047617d181950aa90b608211ba5caec3e503b477681c1ebfd5e44482b5e",
+    "utc": "2026-12-13T07:51:21.760Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3017,
-      "head_frame": "4edc541c486d40956a91f3244b3399a11fbf8ccf06c2c9f144bd60e82e8f2763"
+      "count": 3018,
+      "head_frame": "7a307047617d181950aa90b608211ba5caec3e503b477681c1ebfd5e44482b5e"
     },
     "world": {
-      "count": 2921,
-      "head_frame": "7c67aaa416e98a819ef0a34c29c00248f3bea755afdd6073078be63939a74fd1"
+      "count": 2922,
+      "head_frame": "c812853568ef1e2a7d1afce3c99476d512478d2829abe8d00c444678d9190ef2"
     },
     "registry": {
       "count": 25,
@@ -39,68 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "7c67aaa416e98a819ef0a34c29c00248f3bea755afdd6073078be63939a74fd1",
-    "seq": 2920,
-    "utc": "2026-12-12T18:56:07.452Z",
-    "tick": 3016,
-    "tick_frame": "4edc541c486d40956a91f3244b3399a11fbf8ccf06c2c9f144bd60e82e8f2763",
+    "frame_hash": "c812853568ef1e2a7d1afce3c99476d512478d2829abe8d00c444678d9190ef2",
+    "seq": 2921,
+    "utc": "2026-12-13T07:51:28.044Z",
+    "tick": 3017,
+    "tick_frame": "7a307047617d181950aa90b608211ba5caec3e503b477681c1ebfd5e44482b5e",
     "data": {
       "btc_block_height": {
-        "height": 979861
+        "height": 979947
       },
       "btc_usd": {
-        "spot": "47672.495"
+        "spot": "48592.125"
       },
       "fx_usd": {
         "EUR": "0.9265",
-        "GBP": "0.7739",
-        "JPY": "161.3244",
-        "CNY": "6.6920"
+        "GBP": "0.7738",
+        "JPY": "161.3236",
+        "CNY": "6.6956"
       },
       "crypto_market": {
-        "total_mcap_usd": "1761538076212",
-        "btc_dominance_pct": "54.4"
+        "total_mcap_usd": "1789959259709",
+        "btc_dominance_pct": "54.6"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 76624
+        "tx_count": 81104
       },
       "earthquakes_past_hour": {
-        "count": 4,
-        "max_mag": "2.5"
+        "count": 11,
+        "max_mag": "3.5"
       },
       "iss": {
-        "lat": "-50.268",
-        "lon": "21.952"
+        "lat": "18.716",
+        "lon": "-50.916"
       },
       "space_weather": {
-        "kp": "1.0",
-        "at": "2026-12-12T15:00:00"
+        "kp": "0.33",
+        "at": "2026-12-13T03:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 132,
-        "index": "moderate"
+        "gco2_kwh": 77,
+        "index": "low"
       },
       "hn_top": {
-        "id": 50867875,
-        "title": "OpenAI proves the abc conjecture [pdf]"
+        "id": 50873078,
+        "title": "Memory safe C and C++, checked at compile time"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
-            "yes_price": "0.9995"
+            "question": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
+            "yes_price": "0.435"
           },
           {
-            "question": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
-            "yes_price": "0.9995"
+            "question": "Counter-Strike: G2 vs THE ONE - Map 1 Winner",
+            "yes_price": "0.0005"
           },
           {
-            "question": "Will FC Barcelona win on 2026-12-12?",
-            "yes_price": "0.9945"
+            "question": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
+            "yes_price": "0.655"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "ac771a28faab9be9b5d6919a26b928ba42543ff6f02665b4897fef857190e683"
+  "input_fingerprint": "bbfa6badfa314212d7ce35be6ce73bb981e1cee65118d3413d8630ec4b9c1dd4"
 }
