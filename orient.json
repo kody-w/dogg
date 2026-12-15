@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-14T10:54:34.678Z",
+  "generated_utc": "2026-12-15T08:11:12.613Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3019,
-    "frame_hash": "e87bc11ab76ab65482154faca3a9c37e04ca678f97cb33fe7a928324314fe617",
-    "utc": "2026-12-14T10:54:29.838Z"
+    "seq": 3020,
+    "frame_hash": "722a42b9f352401dfc33c6901d7fec8777909c0072a3b7ecc58db88f4bb5e094",
+    "utc": "2026-12-15T08:10:54.635Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3020,
-      "head_frame": "e87bc11ab76ab65482154faca3a9c37e04ca678f97cb33fe7a928324314fe617"
+      "count": 3021,
+      "head_frame": "722a42b9f352401dfc33c6901d7fec8777909c0072a3b7ecc58db88f4bb5e094"
     },
     "world": {
-      "count": 2924,
-      "head_frame": "edc959cc6f9a47e4e5c6522169af4ddcf0af8ed36f2e035c6dc457621f92a486"
+      "count": 2925,
+      "head_frame": "2e22dbff4ff2d111117e3f7b80c730cfed94c7784ad5c6a016fc249adb7ee5d4"
     },
     "registry": {
       "count": 25,
@@ -39,68 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "edc959cc6f9a47e4e5c6522169af4ddcf0af8ed36f2e035c6dc457621f92a486",
-    "seq": 2923,
-    "utc": "2026-12-14T10:54:33.644Z",
-    "tick": 3019,
-    "tick_frame": "e87bc11ab76ab65482154faca3a9c37e04ca678f97cb33fe7a928324314fe617",
+    "frame_hash": "2e22dbff4ff2d111117e3f7b80c730cfed94c7784ad5c6a016fc249adb7ee5d4",
+    "seq": 2924,
+    "utc": "2026-12-15T08:11:11.726Z",
+    "tick": 3020,
+    "tick_frame": "722a42b9f352401dfc33c6901d7fec8777909c0072a3b7ecc58db88f4bb5e094",
     "data": {
       "btc_block_height": {
-        "height": 980121
+        "height": 980253
       },
       "btc_usd": {
-        "spot": "46856.505"
+        "spot": "44017.695"
       },
       "fx_usd": {
-        "EUR": "0.9269",
-        "GBP": "0.7740",
-        "JPY": "161.4003",
-        "CNY": "6.6880"
+        "EUR": "0.9299",
+        "GBP": "0.7776",
+        "JPY": "161.7591",
+        "CNY": "6.7017"
       },
       "crypto_market": {
-        "total_mcap_usd": "1718293899032",
-        "btc_dominance_pct": "54.9"
+        "total_mcap_usd": "1665833161040",
+        "btc_dominance_pct": "53.3"
       },
       "btc_fees": {
-        "fastest_sat_vb": 1,
+        "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 81593
+        "tx_count": 85989
       },
       "earthquakes_past_hour": {
-        "count": 7,
-        "max_mag": "5.7"
+        "count": 4,
+        "max_mag": "1.9"
       },
       "iss": {
-        "lat": "-13.694",
-        "lon": "72.204"
+        "lat": "48.689",
+        "lon": "33.107"
       },
       "space_weather": {
-        "kp": "2.33",
-        "at": "2026-12-14T06:00:00"
+        "kp": "3.33",
+        "at": "2026-12-15T03:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 143,
+        "gco2_kwh": 167,
         "index": "moderate"
       },
       "hn_top": {
-        "id": 50882876,
-        "title": "I’m leaving Canonical and planning to support open source software in Namibia"
+        "id": 50899404,
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will the Iranian regime fall before 2027?",
-            "yes_price": "0.0075"
-          },
-          {
-            "question": "Will Aston Villa win the 2026-27 English Premier League (EPL) Championship?",
-            "yes_price": "0.0015"
+            "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+            "yes_price": "0.785"
           },
           {
             "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-            "yes_price": "0.444"
+            "yes_price": "0.1665"
+          },
+          {
+            "question": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+            "yes_price": "0.0005"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "77213e62f3ad443a9a3ee1170f5acc7724aca2bf4c1d4813f7921f8ea76dbeb1"
+  "input_fingerprint": "cf9ee56b41c1b64e01ae7f93e88427bf9cbf4db8d0f496173df3a789a24eb8e7"
 }
