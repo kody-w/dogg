@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-17T02:40:54.339Z",
+  "generated_utc": "2026-12-17T08:53:26.767Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3024,
-    "frame_hash": "a2d82b76018c65130eb3bc865ae5659eafeebeb517659725d1a56552003e474a",
-    "utc": "2026-12-17T02:40:48.362Z"
+    "seq": 3025,
+    "frame_hash": "6ddf767a6938d30e58203368e309e3e338ac98f2e8400d91863520c136f64979",
+    "utc": "2026-12-17T08:53:22.120Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3025,
-      "head_frame": "a2d82b76018c65130eb3bc865ae5659eafeebeb517659725d1a56552003e474a"
+      "count": 3026,
+      "head_frame": "6ddf767a6938d30e58203368e309e3e338ac98f2e8400d91863520c136f64979"
     },
     "world": {
-      "count": 2929,
-      "head_frame": "7594e6f19723b8e31e49001207f5b289ef138be78287c036e9257f455748f3a2"
+      "count": 2930,
+      "head_frame": "3da68598a0a8a8f5827a4692255450cfee28de8addaa96003369802317ac4d70"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "7594e6f19723b8e31e49001207f5b289ef138be78287c036e9257f455748f3a2",
-    "seq": 2928,
-    "utc": "2026-12-17T02:40:53.440Z",
-    "tick": 3024,
-    "tick_frame": "a2d82b76018c65130eb3bc865ae5659eafeebeb517659725d1a56552003e474a",
+    "frame_hash": "3da68598a0a8a8f5827a4692255450cfee28de8addaa96003369802317ac4d70",
+    "seq": 2929,
+    "utc": "2026-12-17T08:53:25.397Z",
+    "tick": 3025,
+    "tick_frame": "6ddf767a6938d30e58203368e309e3e338ac98f2e8400d91863520c136f64979",
     "data": {
       "btc_block_height": {
-        "height": 980502
+        "height": 980532
       },
       "btc_usd": {
-        "spot": "44853.075"
+        "spot": "45079.125"
       },
       "fx_usd": {
         "EUR": "0.9353",
@@ -58,7 +58,7 @@
         "CNY": "6.7119"
       },
       "crypto_market": {
-        "total_mcap_usd": "1683612555132",
+        "total_mcap_usd": "1702094570794",
         "btc_dominance_pct": "53.4"
       },
       "btc_fees": {
@@ -66,23 +66,23 @@
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 86081
+        "tx_count": 106571
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "2.3"
+        "count": 11,
+        "max_mag": "5.0"
       },
       "iss": {
-        "lat": "-51.681",
-        "lon": "-96.229"
+        "lat": "-51.164",
+        "lon": "176.162"
       },
       "space_weather": {
-        "kp": "1.67",
-        "at": "2026-12-16T21:00:00"
+        "kp": "1.33",
+        "at": "2026-12-17T03:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 88,
-        "index": "low"
+        "gco2_kwh": 147,
+        "index": "moderate"
       },
       "hn_top": {
         "id": 50927980,
@@ -91,16 +91,16 @@
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Spurs vs. Raptors",
-            "yes_price": "0.993"
+            "question": "Will Katie Britt win the 2028 Republican presidential nomination?",
+            "yes_price": "0.002"
           },
           {
-            "question": "Heat vs. Grizzlies",
-            "yes_price": "0.485"
+            "question": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+            "yes_price": "0.0135"
           },
           {
-            "question": "Lakers vs. Timberwolves",
-            "yes_price": "0.525"
+            "question": "Will the US confirm that aliens exist before 2027?",
+            "yes_price": "0.0025"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "29151679563ac3af47fcb12a8be6002997b5efccb4353f111b5c7b5a44a56f0e"
+  "input_fingerprint": "265a2e177cfb722f8b9c506594c472ec6783cddec432ca6c9592960e2efabb8c"
 }
