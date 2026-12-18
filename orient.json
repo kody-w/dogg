@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-18T15:32:20.992Z",
+  "generated_utc": "2026-12-18T20:03:10.387Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3031,
-    "frame_hash": "bae651378fc7744d01f08ec3c45ba2b35e8ebfca9d026334588d73471cac792d",
-    "utc": "2026-12-18T15:32:14.594Z"
+    "seq": 3032,
+    "frame_hash": "18ffbf3b70156674b92eb1d4b44ba86126897c49e1f0d6de07fdbd1e5d0f0fc3",
+    "utc": "2026-12-18T20:03:03.300Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3032,
-      "head_frame": "bae651378fc7744d01f08ec3c45ba2b35e8ebfca9d026334588d73471cac792d"
+      "count": 3033,
+      "head_frame": "18ffbf3b70156674b92eb1d4b44ba86126897c49e1f0d6de07fdbd1e5d0f0fc3"
     },
     "world": {
-      "count": 2936,
-      "head_frame": "1d9b890251d805f07684cc54b8b0f9a5eaaff76e7183fdae5bc63697ab85c92c"
+      "count": 2937,
+      "head_frame": "1a46b11cb336325b09fac93a0f9102fbb547e4c3711f1c28b0113ac2c1b8d023"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "1d9b890251d805f07684cc54b8b0f9a5eaaff76e7183fdae5bc63697ab85c92c",
-    "seq": 2935,
-    "utc": "2026-12-18T15:32:20.099Z",
-    "tick": 3031,
-    "tick_frame": "bae651378fc7744d01f08ec3c45ba2b35e8ebfca9d026334588d73471cac792d",
+    "frame_hash": "1a46b11cb336325b09fac93a0f9102fbb547e4c3711f1c28b0113ac2c1b8d023",
+    "seq": 2936,
+    "utc": "2026-12-18T20:03:09.004Z",
+    "tick": 3032,
+    "tick_frame": "18ffbf3b70156674b92eb1d4b44ba86126897c49e1f0d6de07fdbd1e5d0f0fc3",
     "data": {
       "btc_block_height": {
-        "height": 980682
+        "height": 980706
       },
       "btc_usd": {
-        "spot": "44998.04"
+        "spot": "45659.8"
       },
       "fx_usd": {
         "EUR": "0.9334",
@@ -58,49 +58,49 @@
         "CNY": "6.7130"
       },
       "crypto_market": {
-        "total_mcap_usd": "1709524798125",
-        "btc_dominance_pct": "53.0"
+        "total_mcap_usd": "1724902376462",
+        "btc_dominance_pct": "53.1"
       },
       "btc_fees": {
         "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 117362
+        "tx_count": 124765
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "2.3"
+        "count": 8,
+        "max_mag": "2.1"
       },
       "iss": {
-        "lat": "-21.507",
-        "lon": "-15.129"
+        "lat": "1.770",
+        "lon": "-103.418"
       },
       "space_weather": {
-        "kp": "0.33",
-        "at": "2026-12-18T12:00:00"
+        "kp": "1.0",
+        "at": "2026-12-18T15:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 118,
+        "gco2_kwh": 95,
         "index": "moderate"
       },
       "hn_top": {
-        "id": 50951237,
-        "title": "Long Live Anna's Archive"
+        "id": 50955002,
+        "title": "Anna's Archive Torrent Swarm Triage"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Counter-Strike: ex-Alter Ego vs TYLOO (BO5) - ESL Challenger League Asia-Pacific Finals Playoffs",
-            "yes_price": "0.55"
+            "question": "UConn vs. Florida Atlantic: O/U 67.5",
+            "yes_price": "0.0005"
           },
           {
-            "question": "Counter-Strike: Lazer Cats vs BIG Academy (BO3) - Roman Imperium Cup Playoffs",
-            "yes_price": "0.43"
+            "question": "US Lecce vs. FC Internazionale Milano: O/U 2.5",
+            "yes_price": "0.715"
           },
           {
-            "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
-            "yes_price": "0.825"
+            "question": "Counter-Strike: magic vs fnatic (BO5) - ESL Challenger League Europe Finals Playoffs",
+            "yes_price": "0.355"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "a00898256ec990c1c8dbe731e75747b883cbbc302590acde06e28f14f7b66fa6"
+  "input_fingerprint": "866d23564c6ca225e39228c29774ea807328dc35dff558d642c5c51f7359178f"
 }
