@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-18T02:34:00.173Z",
+  "generated_utc": "2026-12-18T08:46:50.300Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3029,
-    "frame_hash": "45efc73e5a0ae5ee874eb017c8af20c93fad8be64ab6452b2696fe36cf7eb2d9",
-    "utc": "2026-12-18T02:33:55.730Z"
+    "seq": 3030,
+    "frame_hash": "383b6a108f808e756a89c9f603537f1d99b63d8913727182375b5b1b820cb389",
+    "utc": "2026-12-18T08:46:45.930Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3030,
-      "head_frame": "45efc73e5a0ae5ee874eb017c8af20c93fad8be64ab6452b2696fe36cf7eb2d9"
+      "count": 3031,
+      "head_frame": "383b6a108f808e756a89c9f603537f1d99b63d8913727182375b5b1b820cb389"
     },
     "world": {
-      "count": 2934,
-      "head_frame": "1d735d1324a7aedcd4a6a1aebd705bb15a44de6183d996d976eb1efddd8e3f3b"
+      "count": 2935,
+      "head_frame": "7364de148825e1dab3ff1abd1913c32641ee37db2902410a7ecb8b1598d2eebe"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "1d735d1324a7aedcd4a6a1aebd705bb15a44de6183d996d976eb1efddd8e3f3b",
-    "seq": 2933,
-    "utc": "2026-12-18T02:33:59.344Z",
-    "tick": 3029,
-    "tick_frame": "45efc73e5a0ae5ee874eb017c8af20c93fad8be64ab6452b2696fe36cf7eb2d9",
+    "frame_hash": "7364de148825e1dab3ff1abd1913c32641ee37db2902410a7ecb8b1598d2eebe",
+    "seq": 2934,
+    "utc": "2026-12-18T08:46:48.943Z",
+    "tick": 3030,
+    "tick_frame": "383b6a108f808e756a89c9f603537f1d99b63d8913727182375b5b1b820cb389",
     "data": {
       "btc_block_height": {
-        "height": 980619
+        "height": 980649
       },
       "btc_usd": {
-        "spot": "44435.4"
+        "spot": "44616.82"
       },
       "fx_usd": {
         "EUR": "0.9334",
@@ -58,7 +58,7 @@
         "CNY": "6.7130"
       },
       "crypto_market": {
-        "total_mcap_usd": "1694257097638",
+        "total_mcap_usd": "1689975282724",
         "btc_dominance_pct": "53.0"
       },
       "btc_fees": {
@@ -66,41 +66,41 @@
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 109115
+        "tx_count": 113481
       },
       "earthquakes_past_hour": {
-        "count": 5,
-        "max_mag": "4.5"
+        "count": 4,
+        "max_mag": "4.1"
       },
       "iss": {
-        "lat": "47.454",
-        "lon": "43.660"
+        "lat": "49.429",
+        "lon": "-43.301"
       },
       "space_weather": {
-        "kp": "2.33",
-        "at": "2026-12-17T21:00:00"
+        "kp": "1.0",
+        "at": "2026-12-18T03:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 66,
-        "index": "low"
+        "gco2_kwh": 116,
+        "index": "moderate"
       },
       "hn_top": {
-        "id": 50940325,
-        "title": "Mistral 5 Nano and Flash"
+        "id": 50947153,
+        "title": "The Hacker News community in your city"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Trail Blazers vs. Pacers",
-            "yes_price": "0.995"
+            "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+            "yes_price": "0.815"
           },
           {
-            "question": "Mavericks vs. 76ers",
-            "yes_price": "0.019"
+            "question": "Nonthaburi 4: Ognjen Milic vs Jie Cui",
+            "yes_price": "0.565"
           },
           {
-            "question": "Spread: 49ers (-10.5)",
-            "yes_price": "0.83"
+            "question": "Trump out as President before 2027?",
+            "yes_price": "0.0045"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "06a900274d67787e28c0d344600e93a3a15e5e7e80af2934a618e02bb020b127"
+  "input_fingerprint": "ede4fb50e48028e292bb411196685e5d1497482dc3fa8069a5592e2bbf9167c9"
 }
