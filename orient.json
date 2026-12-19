@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-19T02:40:00.636Z",
+  "generated_utc": "2026-12-19T08:35:31.713Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3034,
-    "frame_hash": "ae5c9c216b83ba5d8168d58610bb767dacc55f4e55bf0573a611f36d26dd7eed",
-    "utc": "2026-12-19T02:39:54.042Z"
+    "seq": 3035,
+    "frame_hash": "6b29060e349df2216e9e2a697acc5165c1bf7b91559f57db9b431fc4c2dee545",
+    "utc": "2026-12-19T08:35:27.179Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3035,
-      "head_frame": "ae5c9c216b83ba5d8168d58610bb767dacc55f4e55bf0573a611f36d26dd7eed"
+      "count": 3036,
+      "head_frame": "6b29060e349df2216e9e2a697acc5165c1bf7b91559f57db9b431fc4c2dee545"
     },
     "world": {
-      "count": 2939,
-      "head_frame": "518bafd807b1e3d1a01f92c3eba39c5f50df28d7d6bb28192ad7e9e2bdcbd20c"
+      "count": 2940,
+      "head_frame": "bf3c19bdfe6da6b1727c876f4bbbda589fabea90b9221e3ba51405ff30001cd6"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "518bafd807b1e3d1a01f92c3eba39c5f50df28d7d6bb28192ad7e9e2bdcbd20c",
-    "seq": 2938,
-    "utc": "2026-12-19T02:39:59.737Z",
-    "tick": 3034,
-    "tick_frame": "ae5c9c216b83ba5d8168d58610bb767dacc55f4e55bf0573a611f36d26dd7eed",
+    "frame_hash": "bf3c19bdfe6da6b1727c876f4bbbda589fabea90b9221e3ba51405ff30001cd6",
+    "seq": 2939,
+    "utc": "2026-12-19T08:35:30.666Z",
+    "tick": 3035,
+    "tick_frame": "6b29060e349df2216e9e2a697acc5165c1bf7b91559f57db9b431fc4c2dee545",
     "data": {
       "btc_block_height": {
-        "height": 980736
+        "height": 980772
       },
       "btc_usd": {
-        "spot": "46906.42"
+        "spot": "47158.09"
       },
       "fx_usd": {
         "EUR": "0.9353",
@@ -58,49 +58,49 @@
         "CNY": "6.7103"
       },
       "crypto_market": {
-        "total_mcap_usd": "1762374558563",
-        "btc_dominance_pct": "53.3"
+        "total_mcap_usd": "1775939701151",
+        "btc_dominance_pct": "53.4"
       },
       "btc_fees": {
-        "fastest_sat_vb": 2,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 119295
+        "tx_count": 107200
       },
       "earthquakes_past_hour": {
-        "count": 7,
+        "count": 13,
         "max_mag": "2.2"
       },
       "iss": {
-        "lat": "-51.340",
-        "lon": "-102.644"
+        "lat": "-26.846",
+        "lon": "90.263"
       },
       "space_weather": {
-        "kp": "0.67",
-        "at": "2026-12-18T21:00:00"
+        "kp": "1.0",
+        "at": "2026-12-19T03:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 121,
-        "index": "moderate"
+        "gco2_kwh": 74,
+        "index": "low"
       },
       "hn_top": {
-        "id": 50958822,
-        "title": "Three bugs in Anthropic's verified Rattle parser"
+        "id": 50961743,
+        "title": "42% of websites that accepted \"Reject all\" still loaded trackers"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Lakers vs. Timberwolves",
-            "yes_price": "0.705"
+            "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+            "yes_price": "0.825"
           },
           {
-            "question": "Warriors vs. Raptors",
-            "yes_price": "0.415"
+            "question": "Mark Ruffalo as Hulk?",
+            "yes_price": "0.9995"
           },
           {
-            "question": "Knicks vs. Wizards",
-            "yes_price": "0.0005"
+            "question": "Will the Fed decrease interest rates by 25 bps after the January 2027 meeting?",
+            "yes_price": "0.0035"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "de135863102c54ebe21b50e89ac24cd391c8d09bb7a250237bb98318f8b16e41"
+  "input_fingerprint": "84cd34aa8eaf2addceab0282a966e720f95e5ce221feb0e343e95ad3f46c5e57"
 }
