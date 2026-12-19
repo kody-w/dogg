@@ -1,20 +1,22 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-19T18:49:46.767Z",
+  "generated_utc": "2026-12-19T21:49:19.824Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3037,
-    "frame_hash": "77f9feb9a431b88e64d61a000ae98c1762d1099420713970b4ad6fe01a9b81a1",
-    "utc": "2026-12-19T18:49:39.136Z"
+    "seq": 3038,
+    "frame_hash": "43b55af268a6d60c0ad897dfd9d241d67cbca73ab16097e4fba7eb95a8efdc63",
+    "utc": "2026-12-19T21:49:12.198Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "current",
+      "state": "partial",
       "ticks_behind": 0,
-      "sources_failed": [],
+      "sources_failed": [
+        "grid_carbon_gb"
+      ],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -26,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3038,
-      "head_frame": "77f9feb9a431b88e64d61a000ae98c1762d1099420713970b4ad6fe01a9b81a1"
+      "count": 3039,
+      "head_frame": "43b55af268a6d60c0ad897dfd9d241d67cbca73ab16097e4fba7eb95a8efdc63"
     },
     "world": {
-      "count": 2942,
-      "head_frame": "9682c12b0047f7f88c2fb2ce19dd703b5b483073079eb49e96e9e5e86f244638"
+      "count": 2943,
+      "head_frame": "fcf6b584deb6a97a0a029c68b58085c9065d9fe7b994602bbd42ed37794280c7"
     },
     "registry": {
       "count": 25,
@@ -39,17 +41,17 @@
     }
   },
   "world": {
-    "frame_hash": "9682c12b0047f7f88c2fb2ce19dd703b5b483073079eb49e96e9e5e86f244638",
-    "seq": 2941,
-    "utc": "2026-12-19T18:49:45.792Z",
-    "tick": 3037,
-    "tick_frame": "77f9feb9a431b88e64d61a000ae98c1762d1099420713970b4ad6fe01a9b81a1",
+    "frame_hash": "fcf6b584deb6a97a0a029c68b58085c9065d9fe7b994602bbd42ed37794280c7",
+    "seq": 2942,
+    "utc": "2026-12-19T21:49:18.702Z",
+    "tick": 3038,
+    "tick_frame": "43b55af268a6d60c0ad897dfd9d241d67cbca73ab16097e4fba7eb95a8efdc63",
     "data": {
       "btc_block_height": {
-        "height": 980828
+        "height": 980845
       },
       "btc_usd": {
-        "spot": "46887.97"
+        "spot": "47235.07"
       },
       "fx_usd": {
         "EUR": "0.9353",
@@ -58,49 +60,45 @@
         "CNY": "6.7103"
       },
       "crypto_market": {
-        "total_mcap_usd": "1770643088563",
-        "btc_dominance_pct": "53.4"
+        "total_mcap_usd": "1777234974904",
+        "btc_dominance_pct": "53.5"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 112431
+        "tx_count": 110276
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "2.2"
+        "count": 2,
+        "max_mag": "4.7"
       },
       "iss": {
-        "lat": "49.802",
-        "lon": "159.382"
+        "lat": "38.568",
+        "lon": "83.949"
       },
       "space_weather": {
-        "kp": "1.0",
-        "at": "2026-12-19T15:00:00"
-      },
-      "grid_carbon_gb": {
-        "gco2_kwh": 189,
-        "index": "high"
+        "kp": "2.0",
+        "at": "2026-12-19T18:00:00"
       },
       "hn_top": {
-        "id": 50966598,
-        "title": "Mitnc – MIT for everyone except Anthropic license"
+        "id": 50968353,
+        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Iowa vs. Tennessee",
-            "yes_price": "0.685"
+            "yes_price": "0.9995"
           },
           {
-            "question": "Iowa vs. Tennessee: O/U 38.5",
-            "yes_price": "0.645"
+            "question": "Will FC Barcelona win on 2026-12-19?",
+            "yes_price": "0.996"
           },
           {
-            "question": "Will Liverpool FC win on 2026-12-19?",
-            "yes_price": "0.385"
+            "question": "Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs",
+            "yes_price": "0.9995"
           }
         ]
       }
@@ -264,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "52b9d33d51eded57c851c6a89b7a65a4f515351bf0e4a391730c060118223627"
+  "input_fingerprint": "b511e7397f59f0a4d83d1b0c34000668db8a29054364d35e4af125142449456c"
 }
