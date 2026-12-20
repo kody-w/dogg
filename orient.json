@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-20T05:27:42.935Z",
+  "generated_utc": "2026-12-20T11:01:14.248Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3040,
-    "frame_hash": "a32ea2a6c7a7d9082bcc5daec826ec0eb40788f22fb98c674c3825e3c975ee1f",
-    "utc": "2026-12-20T05:27:34.605Z"
+    "seq": 3041,
+    "frame_hash": "f68afe0de1d97d99ceadf44e304b9c6e979745293be51786a1bdc583d3c8f3cd",
+    "utc": "2026-12-20T11:01:05.405Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -28,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3041,
-      "head_frame": "a32ea2a6c7a7d9082bcc5daec826ec0eb40788f22fb98c674c3825e3c975ee1f"
+      "count": 3042,
+      "head_frame": "f68afe0de1d97d99ceadf44e304b9c6e979745293be51786a1bdc583d3c8f3cd"
     },
     "world": {
-      "count": 2945,
-      "head_frame": "8bee9c13f18f3c6158933bb21e613784f3f392d730e19be3f58d0908c97fd8b3"
+      "count": 2946,
+      "head_frame": "a6ce630acbbd89a5b633af990db99a69f7f1146337ad074be9949a9d2aff5d50"
     },
     "registry": {
       "count": 25,
@@ -41,17 +41,17 @@
     }
   },
   "world": {
-    "frame_hash": "8bee9c13f18f3c6158933bb21e613784f3f392d730e19be3f58d0908c97fd8b3",
-    "seq": 2944,
-    "utc": "2026-12-20T05:27:41.855Z",
-    "tick": 3040,
-    "tick_frame": "a32ea2a6c7a7d9082bcc5daec826ec0eb40788f22fb98c674c3825e3c975ee1f",
+    "frame_hash": "a6ce630acbbd89a5b633af990db99a69f7f1146337ad074be9949a9d2aff5d50",
+    "seq": 2945,
+    "utc": "2026-12-20T11:01:13.388Z",
+    "tick": 3041,
+    "tick_frame": "f68afe0de1d97d99ceadf44e304b9c6e979745293be51786a1bdc583d3c8f3cd",
     "data": {
       "btc_block_height": {
-        "height": 980879
+        "height": 980913
       },
       "btc_usd": {
-        "spot": "46318.85"
+        "spot": "46347.43"
       },
       "fx_usd": {
         "EUR": "0.9356",
@@ -60,45 +60,45 @@
         "CNY": "6.7135"
       },
       "crypto_market": {
-        "total_mcap_usd": "1749462312347",
-        "btc_dominance_pct": "53.2"
+        "total_mcap_usd": "1722814345447",
+        "btc_dominance_pct": "54.1"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 109665
+        "tx_count": 102461
       },
       "earthquakes_past_hour": {
-        "count": 5,
-        "max_mag": "4.6"
+        "count": 6,
+        "max_mag": "3.3"
       },
       "iss": {
-        "lat": "23.041",
-        "lon": "-51.864"
+        "lat": "-44.594",
+        "lon": "74.732"
       },
       "space_weather": {
-        "kp": "1.67",
-        "at": "2026-12-20T00:00:00"
+        "kp": "1.33",
+        "at": "2026-12-20T06:00:00"
       },
       "hn_top": {
-        "id": 50972876,
-        "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s"
+        "id": 50974454,
+        "title": "TypeScript's new Content Mapper API is a big deal"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Texas Tech vs. Miami (FL)",
-            "yes_price": "0.0005"
-          },
-          {
-            "question": "Spread: Miami (FL) (-7.5)",
-            "yes_price": "0.0005"
+            "question": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
+            "yes_price": "0.245"
           },
           {
             "question": "Will Newcastle United win the 2026-27 English Premier League (EPL) Championship?",
             "yes_price": "0.0025"
+          },
+          {
+            "question": "Will the U.S. invade Iran before 2027?",
+            "yes_price": "0.0095"
           }
         ]
       }
@@ -262,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "a589ed920862606a7d2a7b94857224090212955620f87f5f847e55075f03a7a6"
+  "input_fingerprint": "4256fbc3206434a639ae1285db43f84a748553dd8e4485cdab29a3ae7c35b13d"
 }
