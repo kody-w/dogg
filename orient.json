@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-19T21:49:19.824Z",
+  "generated_utc": "2026-12-20T00:21:11.516Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3038,
-    "frame_hash": "43b55af268a6d60c0ad897dfd9d241d67cbca73ab16097e4fba7eb95a8efdc63",
-    "utc": "2026-12-19T21:49:12.198Z"
+    "seq": 3039,
+    "frame_hash": "bdf96fd8c23fee5519ceb670879a7916a694883093bd4c057742578396c1ea7b",
+    "utc": "2026-12-20T00:21:05.416Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -28,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3039,
-      "head_frame": "43b55af268a6d60c0ad897dfd9d241d67cbca73ab16097e4fba7eb95a8efdc63"
+      "count": 3040,
+      "head_frame": "bdf96fd8c23fee5519ceb670879a7916a694883093bd4c057742578396c1ea7b"
     },
     "world": {
-      "count": 2943,
-      "head_frame": "fcf6b584deb6a97a0a029c68b58085c9065d9fe7b994602bbd42ed37794280c7"
+      "count": 2944,
+      "head_frame": "5d9e62f91de7394331df48dd06a8aaede5a98b057eb3f252a19c25f99a8f1048"
     },
     "registry": {
       "count": 25,
@@ -41,64 +41,64 @@
     }
   },
   "world": {
-    "frame_hash": "fcf6b584deb6a97a0a029c68b58085c9065d9fe7b994602bbd42ed37794280c7",
-    "seq": 2942,
-    "utc": "2026-12-19T21:49:18.702Z",
-    "tick": 3038,
-    "tick_frame": "43b55af268a6d60c0ad897dfd9d241d67cbca73ab16097e4fba7eb95a8efdc63",
+    "frame_hash": "5d9e62f91de7394331df48dd06a8aaede5a98b057eb3f252a19c25f99a8f1048",
+    "seq": 2943,
+    "utc": "2026-12-20T00:21:10.132Z",
+    "tick": 3039,
+    "tick_frame": "bdf96fd8c23fee5519ceb670879a7916a694883093bd4c057742578396c1ea7b",
     "data": {
       "btc_block_height": {
-        "height": 980845
+        "height": 980859
       },
       "btc_usd": {
-        "spot": "47235.07"
+        "spot": "46837.26"
       },
       "fx_usd": {
-        "EUR": "0.9353",
-        "GBP": "0.7826",
-        "JPY": "161.7027",
-        "CNY": "6.7103"
+        "EUR": "0.9356",
+        "GBP": "0.7827",
+        "JPY": "161.7122",
+        "CNY": "6.7135"
       },
       "crypto_market": {
-        "total_mcap_usd": "1777234974904",
-        "btc_dominance_pct": "53.5"
+        "total_mcap_usd": "1767328880669",
+        "btc_dominance_pct": "53.3"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 110276
+        "tx_count": 111096
       },
       "earthquakes_past_hour": {
-        "count": 2,
-        "max_mag": "4.7"
+        "count": 7,
+        "max_mag": "2.6"
       },
       "iss": {
-        "lat": "38.568",
-        "lon": "83.949"
+        "lat": "-50.379",
+        "lon": "-65.510"
       },
       "space_weather": {
-        "kp": "2.0",
-        "at": "2026-12-19T18:00:00"
+        "kp": "1.33",
+        "at": "2026-12-19T21:00:00"
       },
       "hn_top": {
-        "id": 50968353,
-        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
+        "id": 50971112,
+        "title": "Don't Pay Claude API Rates"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Iowa vs. Tennessee",
-            "yes_price": "0.9995"
+            "question": "Seahawks vs. Eagles",
+            "yes_price": "0.835"
           },
           {
-            "question": "Will FC Barcelona win on 2026-12-19?",
-            "yes_price": "0.996"
+            "question": "Boise State vs. Texas",
+            "yes_price": "0.0005"
           },
           {
-            "question": "Counter-Strike: B8 vs WBT (BO3) - DraculaN Playoffs",
-            "yes_price": "0.9995"
+            "question": "Trail Blazers vs. Hornets",
+            "yes_price": "0.385"
           }
         ]
       }
@@ -262,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "b511e7397f59f0a4d83d1b0c34000668db8a29054364d35e4af125142449456c"
+  "input_fingerprint": "6d27b2b01e1c116405ecb9a3830957eb9ddf3bde8046debd5a609d6174c13fa6"
 }
