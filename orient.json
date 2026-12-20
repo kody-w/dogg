@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-20T20:00:46.649Z",
+  "generated_utc": "2026-12-20T23:29:47.788Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3043,
-    "frame_hash": "105cb9b824cb527f395e3ed2094506ba34230e3665fa2629f6d46ec3675dcae5",
-    "utc": "2026-12-20T20:00:39.501Z"
+    "seq": 3044,
+    "frame_hash": "d2d7eb0cded1e8c64554044802cb93fd8a310252844684fa9e0ca754e84df7b5",
+    "utc": "2026-12-20T23:29:41.648Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -28,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3044,
-      "head_frame": "105cb9b824cb527f395e3ed2094506ba34230e3665fa2629f6d46ec3675dcae5"
+      "count": 3045,
+      "head_frame": "d2d7eb0cded1e8c64554044802cb93fd8a310252844684fa9e0ca754e84df7b5"
     },
     "world": {
-      "count": 2948,
-      "head_frame": "ec215cfb0ecfc54efd82d5dc565246f0d71a321506a3e263a175853d2618a876"
+      "count": 2949,
+      "head_frame": "5fb710fdc73cd9d6b5796f3bfd8d156482e00660e851580a32e64728200c427d"
     },
     "registry": {
       "count": 25,
@@ -41,17 +41,17 @@
     }
   },
   "world": {
-    "frame_hash": "ec215cfb0ecfc54efd82d5dc565246f0d71a321506a3e263a175853d2618a876",
-    "seq": 2947,
-    "utc": "2026-12-20T20:00:45.273Z",
-    "tick": 3043,
-    "tick_frame": "105cb9b824cb527f395e3ed2094506ba34230e3665fa2629f6d46ec3675dcae5",
+    "frame_hash": "5fb710fdc73cd9d6b5796f3bfd8d156482e00660e851580a32e64728200c427d",
+    "seq": 2948,
+    "utc": "2026-12-20T23:29:46.440Z",
+    "tick": 3044,
+    "tick_frame": "d2d7eb0cded1e8c64554044802cb93fd8a310252844684fa9e0ca754e84df7b5",
     "data": {
       "btc_block_height": {
-        "height": 980975
+        "height": 980990
       },
       "btc_usd": {
-        "spot": "46856.93"
+        "spot": "46307.64"
       },
       "fx_usd": {
         "EUR": "0.9356",
@@ -60,45 +60,45 @@
         "CNY": "6.7135"
       },
       "crypto_market": {
-        "total_mcap_usd": "1734353031750",
-        "btc_dominance_pct": "54.3"
+        "total_mcap_usd": "1721550849918",
+        "btc_dominance_pct": "54.2"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 105357
+        "tx_count": 103831
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "2.8"
+        "count": 4,
+        "max_mag": "4.4"
       },
       "iss": {
-        "lat": "3.771",
-        "lon": "-116.264"
+        "lat": "-51.575",
+        "lon": "-83.459"
       },
       "space_weather": {
-        "kp": "1.0",
-        "at": "2026-12-20T15:00:00"
+        "kp": "1.33",
+        "at": "2026-12-20T18:00:00"
       },
       "hn_top": {
-        "id": 50979897,
-        "title": "3FS: High Performance Distributed Filesystem"
+        "id": 50980867,
+        "title": "I got a live feed of everyone's Gemini chat titles"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Bengals vs. Panthers",
-            "yes_price": "0.115"
+            "question": "Cowboys vs. Rams",
+            "yes_price": "0.225"
           },
           {
-            "question": "Dolphins vs. Packers: O/U 44.5",
-            "yes_price": "0.185"
+            "question": "Spread: Vikings (-3.5)",
+            "yes_price": "0.505"
           },
           {
-            "question": "Falcons vs. Commanders",
-            "yes_price": "0.145"
+            "question": "Broncos vs. Raiders",
+            "yes_price": "0.575"
           }
         ]
       }
@@ -262,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "7f032e4a5ff24060ffdc068cdc94508d309f43fdbce2f03135b052dab5fa7fcc"
+  "input_fingerprint": "621fa9e39dafcd884e1bb834e5a4beeb20b3bf38f51747b6d5d6e53ebeed124d"
 }
