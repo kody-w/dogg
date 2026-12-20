@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-20T11:01:14.248Z",
+  "generated_utc": "2026-12-20T16:06:52.899Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3041,
-    "frame_hash": "f68afe0de1d97d99ceadf44e304b9c6e979745293be51786a1bdc583d3c8f3cd",
-    "utc": "2026-12-20T11:01:05.405Z"
+    "seq": 3042,
+    "frame_hash": "aa30d544a724960b39a4cd33782e9b4eed2b98a68ace9ae2055ee43740d9a4fd",
+    "utc": "2026-12-20T16:06:42.512Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -28,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3042,
-      "head_frame": "f68afe0de1d97d99ceadf44e304b9c6e979745293be51786a1bdc583d3c8f3cd"
+      "count": 3043,
+      "head_frame": "aa30d544a724960b39a4cd33782e9b4eed2b98a68ace9ae2055ee43740d9a4fd"
     },
     "world": {
-      "count": 2946,
-      "head_frame": "a6ce630acbbd89a5b633af990db99a69f7f1146337ad074be9949a9d2aff5d50"
+      "count": 2947,
+      "head_frame": "373b117526b240ab4c5edcd81a00a8a9c4bea5cdb5283d6fa04a2cdf333da886"
     },
     "registry": {
       "count": 25,
@@ -41,17 +41,17 @@
     }
   },
   "world": {
-    "frame_hash": "a6ce630acbbd89a5b633af990db99a69f7f1146337ad074be9949a9d2aff5d50",
-    "seq": 2945,
-    "utc": "2026-12-20T11:01:13.388Z",
-    "tick": 3041,
-    "tick_frame": "f68afe0de1d97d99ceadf44e304b9c6e979745293be51786a1bdc583d3c8f3cd",
+    "frame_hash": "373b117526b240ab4c5edcd81a00a8a9c4bea5cdb5283d6fa04a2cdf333da886",
+    "seq": 2946,
+    "utc": "2026-12-20T16:06:51.527Z",
+    "tick": 3042,
+    "tick_frame": "aa30d544a724960b39a4cd33782e9b4eed2b98a68ace9ae2055ee43740d9a4fd",
     "data": {
       "btc_block_height": {
-        "height": 980913
+        "height": 980949
       },
       "btc_usd": {
-        "spot": "46347.43"
+        "spot": "46349.71"
       },
       "fx_usd": {
         "EUR": "0.9356",
@@ -60,45 +60,45 @@
         "CNY": "6.7135"
       },
       "crypto_market": {
-        "total_mcap_usd": "1722814345447",
-        "btc_dominance_pct": "54.1"
+        "total_mcap_usd": "1717780433541",
+        "btc_dominance_pct": "54.2"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 102461
+        "tx_count": 101798
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "3.3"
+        "count": 14,
+        "max_mag": "2.9"
       },
       "iss": {
-        "lat": "-44.594",
-        "lon": "74.732"
+        "lat": "-9.407",
+        "lon": "118.656"
       },
       "space_weather": {
-        "kp": "1.33",
-        "at": "2026-12-20T06:00:00"
+        "kp": "0.67",
+        "at": "2026-12-20T12:00:00"
       },
       "hn_top": {
-        "id": 50974454,
-        "title": "TypeScript's new Content Mapper API is a big deal"
+        "id": 50976255,
+        "title": "Block Anthropic traffic from your websites"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Counter-Strike: TYLOO vs BC.Game Esports (BO3) - eXTREMESLAND Stage 2 Playoffs",
-            "yes_price": "0.245"
+            "question": "Will Crystal Palace FC win on 2026-12-20?",
+            "yes_price": "0.0005"
           },
           {
-            "question": "Will Newcastle United win the 2026-27 English Premier League (EPL) Championship?",
-            "yes_price": "0.0025"
+            "question": "Dolphins vs. Packers: O/U 44.5",
+            "yes_price": "0.51"
           },
           {
-            "question": "Will the U.S. invade Iran before 2027?",
-            "yes_price": "0.0095"
+            "question": "Torino FC vs. Cagliari Calcio: Torino FC O/U 1.5",
+            "yes_price": "0.0005"
           }
         ]
       }
@@ -262,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "4256fbc3206434a639ae1285db43f84a748553dd8e4485cdab29a3ae7c35b13d"
+  "input_fingerprint": "6aa27960c58d68e0234c8decf962bb7bc76440357a94d54de2310c96117ced12"
 }
