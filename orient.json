@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-22T07:58:34.064Z",
+  "generated_utc": "2026-12-22T15:38:39.770Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3049,
-    "frame_hash": "5560c62b30d16117bde7d9eaf082338f04236283cf912a9002d26eea25e7cf4b",
-    "utc": "2026-12-22T07:58:29.555Z"
+    "seq": 3050,
+    "frame_hash": "9a076f25277231eaa2189b2f7cdc7293a45e8b749382612decd198fa4a0de29e",
+    "utc": "2026-12-22T15:38:32.476Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3050,
-      "head_frame": "5560c62b30d16117bde7d9eaf082338f04236283cf912a9002d26eea25e7cf4b"
+      "count": 3051,
+      "head_frame": "9a076f25277231eaa2189b2f7cdc7293a45e8b749382612decd198fa4a0de29e"
     },
     "world": {
-      "count": 2954,
-      "head_frame": "5d13b99c399dda5d1eb7bacbd543787e205cbc8bc762d0cad68169b346fe6078"
+      "count": 2955,
+      "head_frame": "1d6f899ea722defd66511918dfb36e92f057e21312d8061affc96c92e3354289"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "5d13b99c399dda5d1eb7bacbd543787e205cbc8bc762d0cad68169b346fe6078",
-    "seq": 2953,
-    "utc": "2026-12-22T07:58:32.975Z",
-    "tick": 3049,
-    "tick_frame": "5560c62b30d16117bde7d9eaf082338f04236283cf912a9002d26eea25e7cf4b",
+    "frame_hash": "1d6f899ea722defd66511918dfb36e92f057e21312d8061affc96c92e3354289",
+    "seq": 2954,
+    "utc": "2026-12-22T15:38:38.729Z",
+    "tick": 3050,
+    "tick_frame": "9a076f25277231eaa2189b2f7cdc7293a45e8b749382612decd198fa4a0de29e",
     "data": {
       "btc_block_height": {
-        "height": 981143
+        "height": 981186
       },
       "btc_usd": {
-        "spot": "44872.97"
+        "spot": "45497.68"
       },
       "fx_usd": {
         "EUR": "0.9346",
@@ -58,49 +58,49 @@
         "CNY": "6.7120"
       },
       "crypto_market": {
-        "total_mcap_usd": "1667896227927",
-        "btc_dominance_pct": "54.1"
+        "total_mcap_usd": "1711050801267",
+        "btc_dominance_pct": "53.4"
       },
       "btc_fees": {
-        "fastest_sat_vb": 5,
+        "fastest_sat_vb": 3,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 101577
+        "tx_count": 98122
       },
       "earthquakes_past_hour": {
-        "count": 5,
-        "max_mag": "2.7"
+        "count": 4,
+        "max_mag": "3.0"
       },
       "iss": {
-        "lat": "-51.077",
-        "lon": "135.483"
+        "lat": "-45.897",
+        "lon": "-4.244"
       },
       "space_weather": {
-        "kp": "1.0",
-        "at": "2026-12-22T03:00:00"
+        "kp": "0.33",
+        "at": "2026-12-22T12:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 159,
-        "index": "moderate"
+        "gco2_kwh": 189,
+        "index": "high"
       },
       "hn_top": {
-        "id": 51002442,
-        "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\""
+        "id": 51006486,
+        "title": "Linux on Apple Silicon M1-M6"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Trump out as President before 2027?",
-            "yes_price": "0.0045"
-          },
-          {
             "question": "Boxing: Jake Paul vs. Cédric Doumbé",
-            "yes_price": "0.685"
+            "yes_price": "0.695"
           },
           {
-            "question": "Will Satoshi move any Bitcoin in 2026?",
-            "yes_price": "0.02"
+            "question": "Trump out as President before 2027?",
+            "yes_price": "0.0035"
+          },
+          {
+            "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+            "yes_price": "0.2885"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "f0896878cb5419363ca56abde18c08bd6f5e2df2254c59547f8280368190870f"
+  "input_fingerprint": "1c92450c5d50cf4bfff1e2d83a68dac5a8e55d54aa0a2c3e5383e8cd42f298ee"
 }
