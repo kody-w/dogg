@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-21T19:26:42.700Z",
+  "generated_utc": "2026-12-22T01:43:22.645Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3047,
-    "frame_hash": "29f22b2a77329a28c0b8261b8fa47f6f5a85d3ebba660acdcba108f0e15fc8ff",
-    "utc": "2026-12-21T19:26:35.493Z"
+    "seq": 3048,
+    "frame_hash": "d3e49c99fa530fc2fa31a4134382d053a8d67b46768b2b9b79b9b1c39ee0c929",
+    "utc": "2026-12-22T01:43:16.599Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -28,12 +28,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3048,
-      "head_frame": "29f22b2a77329a28c0b8261b8fa47f6f5a85d3ebba660acdcba108f0e15fc8ff"
+      "count": 3049,
+      "head_frame": "d3e49c99fa530fc2fa31a4134382d053a8d67b46768b2b9b79b9b1c39ee0c929"
     },
     "world": {
-      "count": 2952,
-      "head_frame": "cc9d9e866fe34f51e2b751b64f23ac5afdedad46f25efa00103cadccc196101c"
+      "count": 2953,
+      "head_frame": "a844bcd1f8a07417604f87c00b56b0e3861d9cafc10b73bf4fd5ae2236e6b63f"
     },
     "registry": {
       "count": 25,
@@ -41,64 +41,64 @@
     }
   },
   "world": {
-    "frame_hash": "cc9d9e866fe34f51e2b751b64f23ac5afdedad46f25efa00103cadccc196101c",
-    "seq": 2951,
-    "utc": "2026-12-21T19:26:41.315Z",
-    "tick": 3047,
-    "tick_frame": "29f22b2a77329a28c0b8261b8fa47f6f5a85d3ebba660acdcba108f0e15fc8ff",
+    "frame_hash": "a844bcd1f8a07417604f87c00b56b0e3861d9cafc10b73bf4fd5ae2236e6b63f",
+    "seq": 2952,
+    "utc": "2026-12-22T01:43:21.304Z",
+    "tick": 3048,
+    "tick_frame": "d3e49c99fa530fc2fa31a4134382d053a8d67b46768b2b9b79b9b1c39ee0c929",
     "data": {
       "btc_block_height": {
-        "height": 981099
+        "height": 981123
       },
       "btc_usd": {
-        "spot": "44734.22"
+        "spot": "44808.64"
       },
       "fx_usd": {
-        "EUR": "0.9361",
-        "GBP": "0.7823",
-        "JPY": "161.6491",
-        "CNY": "6.7084"
+        "EUR": "0.9346",
+        "GBP": "0.7825",
+        "JPY": "161.6863",
+        "CNY": "6.7120"
       },
       "crypto_market": {
-        "total_mcap_usd": "1696234108708",
-        "btc_dominance_pct": "52.9"
+        "total_mcap_usd": "1699149541782",
+        "btc_dominance_pct": "53.0"
       },
       "btc_fees": {
-        "fastest_sat_vb": 2,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 85464
+        "tx_count": 81956
       },
       "earthquakes_past_hour": {
-        "count": 10,
-        "max_mag": "5.1"
+        "count": 9,
+        "max_mag": "4.9"
       },
       "iss": {
-        "lat": "-34.892",
-        "lon": "-77.271"
+        "lat": "-46.395",
+        "lon": "-150.546"
       },
       "space_weather": {
-        "kp": "1.67",
-        "at": "2026-12-21T15:00:00"
+        "kp": "1.33",
+        "at": "2026-12-21T21:00:00"
       },
       "hn_top": {
-        "id": 50994244,
-        "title": "There's currently no reason to use Fable 5.2 or Opus 5.5"
+        "id": 50999227,
+        "title": "Opus 5.6 can't write a tokenizer"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will Chelsea FC win on 2026-12-21?",
-            "yes_price": "0.465"
+            "question": "Knicks vs. Cavaliers",
+            "yes_price": "0.15"
           },
           {
             "question": "Spread: Chiefs (-10.5)",
-            "yes_price": "0.495"
+            "yes_price": "0.435"
           },
           {
-            "question": "Dota 2: Yellow Submarine vs MODUS (BO3) - EPL Masters Group B",
-            "yes_price": "0.9995"
+            "question": "Patriots vs. Chiefs",
+            "yes_price": "0.195"
           }
         ]
       }
@@ -262,5 +262,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "d0ca4c04fc104a573905d8ac141a8440b7e2f97c37052f178caea32c4a3439a7"
+  "input_fingerprint": "b6353374061b9923b0c843dde303adaac96dfd22aa959ca2dd5b0195e08a2d3d"
 }
