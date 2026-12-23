@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-23T15:11:54.183Z",
+  "generated_utc": "2026-12-23T20:40:46.938Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3054,
-    "frame_hash": "e512f9b3641af5bba394e1cbdede624b0c6cc91792f7ad86f6552712019e819c",
-    "utc": "2026-12-23T15:11:47.608Z"
+    "seq": 3055,
+    "frame_hash": "52bdb7d248945bfcf61b51c0e763e02dcfe88fd2c86d4a4ab1f1b1fca90f8550",
+    "utc": "2026-12-23T20:40:42.507Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3055,
-      "head_frame": "e512f9b3641af5bba394e1cbdede624b0c6cc91792f7ad86f6552712019e819c"
+      "count": 3056,
+      "head_frame": "52bdb7d248945bfcf61b51c0e763e02dcfe88fd2c86d4a4ab1f1b1fca90f8550"
     },
     "world": {
-      "count": 2959,
-      "head_frame": "218f073d7db403fd64f31d9c79321d3af47364f107de3a98deaff3c5b2f99b56"
+      "count": 2960,
+      "head_frame": "49ddfa240c50de2b2992039ab314e3893b1ddbea3a92c54e7657f5205e76822e"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "218f073d7db403fd64f31d9c79321d3af47364f107de3a98deaff3c5b2f99b56",
-    "seq": 2958,
-    "utc": "2026-12-23T15:11:53.123Z",
-    "tick": 3054,
-    "tick_frame": "e512f9b3641af5bba394e1cbdede624b0c6cc91792f7ad86f6552712019e819c",
+    "frame_hash": "49ddfa240c50de2b2992039ab314e3893b1ddbea3a92c54e7657f5205e76822e",
+    "seq": 2959,
+    "utc": "2026-12-23T20:40:45.876Z",
+    "tick": 3055,
+    "tick_frame": "52bdb7d248945bfcf61b51c0e763e02dcfe88fd2c86d4a4ab1f1b1fca90f8550",
     "data": {
       "btc_block_height": {
-        "height": 981317
+        "height": 981342
       },
       "btc_usd": {
-        "spot": "46543.17"
+        "spot": "47250"
       },
       "fx_usd": {
         "EUR": "0.9344",
@@ -58,49 +58,49 @@
         "CNY": "6.7124"
       },
       "crypto_market": {
-        "total_mcap_usd": "1756476274350",
+        "total_mcap_usd": "1762710878253",
         "btc_dominance_pct": "53.8"
       },
       "btc_fees": {
-        "fastest_sat_vb": 2,
-        "hour_sat_vb": 1
+        "fastest_sat_vb": 5,
+        "hour_sat_vb": 4
       },
       "btc_mempool": {
-        "tx_count": 92786
+        "tx_count": 98366
       },
       "earthquakes_past_hour": {
-        "count": 5,
-        "max_mag": "5.0"
+        "count": 7,
+        "max_mag": "2.6"
       },
       "iss": {
-        "lat": "-26.446",
-        "lon": "99.241"
+        "lat": "14.892",
+        "lon": "-153.368"
       },
       "space_weather": {
-        "kp": "3.33",
-        "at": "2026-12-23T12:00:00"
+        "kp": "4.67",
+        "at": "2026-12-23T15:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 70,
+        "gco2_kwh": 71,
         "index": "low"
       },
       "hn_top": {
-        "id": 51022690,
-        "title": "Undocumented Hacker News Features"
+        "id": 51025885,
+        "title": "Shellvetica"
       },
       "prediction_markets": {
         "top_by_volume": [
+          {
+            "question": "Zalgiris Kaunas vs. Valencia",
+            "yes_price": "0.0005"
+          },
           {
             "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
             "yes_price": "0.9995"
           },
           {
-            "question": "Trump out as President before 2027?",
-            "yes_price": "0.0035"
-          },
-          {
-            "question": "Boxing: Jake Paul vs. Cédric Doumbé",
-            "yes_price": "0.695"
+            "question": "Louisiana vs. Jacksonville State",
+            "yes_price": "0.905"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "03e9058be16dd7a5b25c0a01c38f55cb6068c43f87f2fe25ea86b113606eb1b5"
+  "input_fingerprint": "a5db8501f4209c02ff37736bd43f9ac2a30152b80d91c55f49bd1e7574e5f998"
 }
