@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-23T01:21:06.666Z",
+  "generated_utc": "2026-12-23T07:32:59.985Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3052,
-    "frame_hash": "71def51d62b3c1436f85e4ac6bd3f6ac196dd5d520f26aad2e6e1b446b1ff502",
-    "utc": "2026-12-23T01:21:01.478Z"
+    "seq": 3053,
+    "frame_hash": "4fb23f2eb31a28d7e1ea79bee7405b4820463a56e4313825398ac72524b0122a",
+    "utc": "2026-12-23T07:32:55.628Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3053,
-      "head_frame": "71def51d62b3c1436f85e4ac6bd3f6ac196dd5d520f26aad2e6e1b446b1ff502"
+      "count": 3054,
+      "head_frame": "4fb23f2eb31a28d7e1ea79bee7405b4820463a56e4313825398ac72524b0122a"
     },
     "world": {
-      "count": 2957,
-      "head_frame": "99f5557ad70d9d0ffe316985ef320fcd6899c908ed29a54a0e4eef708aa74fa8"
+      "count": 2958,
+      "head_frame": "e3e4f1d5b6d32739a6f689045f0497e9bc45e9bb87c234c0a94990164b63c338"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "99f5557ad70d9d0ffe316985ef320fcd6899c908ed29a54a0e4eef708aa74fa8",
-    "seq": 2956,
-    "utc": "2026-12-23T01:21:05.308Z",
-    "tick": 3052,
-    "tick_frame": "71def51d62b3c1436f85e4ac6bd3f6ac196dd5d520f26aad2e6e1b446b1ff502",
+    "frame_hash": "e3e4f1d5b6d32739a6f689045f0497e9bc45e9bb87c234c0a94990164b63c338",
+    "seq": 2957,
+    "utc": "2026-12-23T07:32:58.777Z",
+    "tick": 3053,
+    "tick_frame": "4fb23f2eb31a28d7e1ea79bee7405b4820463a56e4313825398ac72524b0122a",
     "data": {
       "btc_block_height": {
-        "height": 981256
+        "height": 981286
       },
       "btc_usd": {
-        "spot": "47417.28"
+        "spot": "47280.92"
       },
       "fx_usd": {
         "EUR": "0.9344",
@@ -58,49 +58,49 @@
         "CNY": "6.7124"
       },
       "crypto_market": {
-        "total_mcap_usd": "1768619660516",
+        "total_mcap_usd": "1763550613799",
         "btc_dominance_pct": "53.9"
       },
       "btc_fees": {
-        "fastest_sat_vb": 2,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 88274
+        "tx_count": 91124
       },
       "earthquakes_past_hour": {
-        "count": 19,
-        "max_mag": "2.7"
+        "count": 6,
+        "max_mag": "4.9"
       },
       "iss": {
-        "lat": "-12.429",
-        "lon": "-36.575"
+        "lat": "-10.906",
+        "lon": "-129.814"
       },
       "space_weather": {
         "kp": "0.67",
-        "at": "2026-12-22T21:00:00"
+        "at": "2026-12-23T03:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 119,
-        "index": "moderate"
+        "gco2_kwh": 85,
+        "index": "low"
       },
       "hn_top": {
-        "id": 51012156,
-        "title": "Starship Caught"
+        "id": 51018472,
+        "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Toledo vs. Georgia Southern",
-            "yes_price": "0.055"
+            "question": "Trump out as President before 2027?",
+            "yes_price": "0.0035"
           },
           {
-            "question": "Raptors vs. Wizards",
-            "yes_price": "0.565"
+            "question": "Boxing: Jake Paul vs. Cédric Doumbé",
+            "yes_price": "0.695"
           },
           {
-            "question": "Pistons vs. Thunder",
-            "yes_price": "0.525"
+            "question": "Will John McEntee win the 2028 US Presidential Election?",
+            "yes_price": "0.0385"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "1ea7f7923872c8dd42202eeff0327f19d9b48b00143c8db23350362e1cef6e20"
+  "input_fingerprint": "05ef422885daf3c2ed856c04a92bf1ebc83c6e794bdcdb8e402ba4fcdf9110c3"
 }
