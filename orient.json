@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-24T00:49:42.031Z",
+  "generated_utc": "2026-12-24T06:58:13.500Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3056,
-    "frame_hash": "44eeadee983bb95a7b85df9a77a823d813abd83b9ab959d588b6a1908e76eb16",
-    "utc": "2026-12-24T00:49:36.834Z"
+    "seq": 3057,
+    "frame_hash": "a85e54b0be92a73f0872f8ccc0c9d91a0f40fa3cff1e54ca8545f233055b1581",
+    "utc": "2026-12-24T06:57:54.934Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3057,
-      "head_frame": "44eeadee983bb95a7b85df9a77a823d813abd83b9ab959d588b6a1908e76eb16"
+      "count": 3058,
+      "head_frame": "a85e54b0be92a73f0872f8ccc0c9d91a0f40fa3cff1e54ca8545f233055b1581"
     },
     "world": {
-      "count": 2961,
-      "head_frame": "9821accc633a8fb86c7b232828e8d4129cf5fc4ad1ae521eec8c61a46db4d527"
+      "count": 2962,
+      "head_frame": "8dff6b6b92db1ff52fd353738fbf3997d103d51b7aa04a80f1980b777f6f2c24"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "9821accc633a8fb86c7b232828e8d4129cf5fc4ad1ae521eec8c61a46db4d527",
-    "seq": 2960,
-    "utc": "2026-12-24T00:49:40.632Z",
-    "tick": 3056,
-    "tick_frame": "44eeadee983bb95a7b85df9a77a823d813abd83b9ab959d588b6a1908e76eb16",
+    "frame_hash": "8dff6b6b92db1ff52fd353738fbf3997d103d51b7aa04a80f1980b777f6f2c24",
+    "seq": 2961,
+    "utc": "2026-12-24T06:58:12.597Z",
+    "tick": 3057,
+    "tick_frame": "a85e54b0be92a73f0872f8ccc0c9d91a0f40fa3cff1e54ca8545f233055b1581",
     "data": {
       "btc_block_height": {
-        "height": 981368
+        "height": 981404
       },
       "btc_usd": {
-        "spot": "46978.74"
+        "spot": "47575.69"
       },
       "fx_usd": {
         "EUR": "0.9365",
@@ -58,49 +58,49 @@
         "CNY": "6.7114"
       },
       "crypto_market": {
-        "total_mcap_usd": "1760749755947",
-        "btc_dominance_pct": "53.7"
+        "total_mcap_usd": "1772577827420",
+        "btc_dominance_pct": "53.9"
       },
       "btc_fees": {
-        "fastest_sat_vb": 1,
+        "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 84012
+        "tx_count": 80530
       },
       "earthquakes_past_hour": {
-        "count": 16,
-        "max_mag": "2.9"
+        "count": 8,
+        "max_mag": "3.2"
       },
       "iss": {
-        "lat": "34.440",
-        "lon": "8.134"
+        "lat": "26.798",
+        "lon": "-94.764"
       },
       "space_weather": {
-        "kp": "3.67",
-        "at": "2026-12-23T18:00:00"
+        "kp": "5.67",
+        "at": "2026-12-24T03:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 44,
+        "gco2_kwh": 51,
         "index": "low"
       },
       "hn_top": {
-        "id": 50999769,
-        "title": "We are entering the software singularity"
+        "id": 51025885,
+        "title": "Shellvetica"
       },
       "prediction_markets": {
         "top_by_volume": [
+          {
+            "question": "Boxing: Jake Paul vs. Cédric Doumbé",
+            "yes_price": "0.715"
+          },
           {
             "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
             "yes_price": "0.9995"
           },
           {
-            "question": "Cavaliers vs. Wizards",
-            "yes_price": "0.805"
-          },
-          {
-            "question": "Boxing: Jake Paul vs. Cédric Doumbé",
-            "yes_price": "0.705"
+            "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+            "yes_price": "0.0095"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "abfd6f0cb9e854eeb65111a2f4ec3d00f30231b7b9e534330b623f6de8f12f1f"
+  "input_fingerprint": "d48697eb7e93d546d0cf56f85e01821a4741ad74cb90d9e60047a04c8a57ffb5"
 }
