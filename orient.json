@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-24T14:40:50.748Z",
+  "generated_utc": "2026-12-24T20:15:43.470Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3058,
-    "frame_hash": "af214c8bb1f32f9594543dd49806d6e604f162f3d2e84577717e4f66edbeaed6",
-    "utc": "2026-12-24T14:40:41.289Z"
+    "seq": 3059,
+    "frame_hash": "2939b7cff69a704ee6be66fa8f9416387e06b149a0056f7c5a6472e5dfc86b78",
+    "utc": "2026-12-24T20:15:37.667Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3059,
-      "head_frame": "af214c8bb1f32f9594543dd49806d6e604f162f3d2e84577717e4f66edbeaed6"
+      "count": 3060,
+      "head_frame": "2939b7cff69a704ee6be66fa8f9416387e06b149a0056f7c5a6472e5dfc86b78"
     },
     "world": {
-      "count": 2963,
-      "head_frame": "165852423a38c2c011639cc11625df589d06f9558b2404627201280128c054a5"
+      "count": 2964,
+      "head_frame": "547f4e6c937970912dce8d9fcc08c73c01f1676ec0b37439726fcad16d6c0f0f"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "165852423a38c2c011639cc11625df589d06f9558b2404627201280128c054a5",
-    "seq": 2962,
-    "utc": "2026-12-24T14:40:49.582Z",
-    "tick": 3058,
-    "tick_frame": "af214c8bb1f32f9594543dd49806d6e604f162f3d2e84577717e4f66edbeaed6",
+    "frame_hash": "547f4e6c937970912dce8d9fcc08c73c01f1676ec0b37439726fcad16d6c0f0f",
+    "seq": 2963,
+    "utc": "2026-12-24T20:15:42.081Z",
+    "tick": 3059,
+    "tick_frame": "2939b7cff69a704ee6be66fa8f9416387e06b149a0056f7c5a6472e5dfc86b78",
     "data": {
       "btc_block_height": {
-        "height": 981443
+        "height": 981468
       },
       "btc_usd": {
-        "spot": "48387.53"
+        "spot": "48226.64"
       },
       "fx_usd": {
         "EUR": "0.9365",
@@ -58,49 +58,49 @@
         "CNY": "6.7114"
       },
       "crypto_market": {
-        "total_mcap_usd": "1798987337369",
-        "btc_dominance_pct": "54.1"
+        "total_mcap_usd": "1791462261492",
+        "btc_dominance_pct": "54.3"
       },
       "btc_fees": {
         "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 90142
+        "tx_count": 90458
       },
       "earthquakes_past_hour": {
-        "count": 7,
-        "max_mag": "2.6"
+        "count": 10,
+        "max_mag": "2.7"
       },
       "iss": {
-        "lat": "22.182",
-        "lon": "142.971"
+        "lat": "-46.534",
+        "lon": "-84.696"
       },
       "space_weather": {
-        "kp": "4.0",
-        "at": "2026-12-24T09:00:00"
+        "kp": "5.33",
+        "at": "2026-12-24T15:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 49,
+        "gco2_kwh": 69,
         "index": "low"
       },
       "hn_top": {
-        "id": 51036197,
-        "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands"
+        "id": 51027595,
+        "title": "Open-source AI backers are organizing for a Washington fight"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Boxing: Jake Paul vs. Cédric Doumbé",
-            "yes_price": "0.715"
+            "yes_price": "0.735"
           },
           {
-            "question": "Dota 2: LEGION vs Yellow Submarine - Game 1 Winner",
-            "yes_price": "0.0005"
+            "question": "Wyoming vs. Tulane",
+            "yes_price": "0.525"
           },
           {
-            "question": "Will Variational launch a token by December 31, 2026?",
-            "yes_price": "0.4385"
+            "question": "Dota 2: Natus Vincere vs CyberHero - Game 1 Winner",
+            "yes_price": "0.9995"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "2f6cdf9c67d00edb1fd4760d1061667a896dde5f5699f03c739654af2850d01b"
+  "input_fingerprint": "2cc20d100eb358e9ded2c3800b68f0f4b76a104f4e874653f4fb80d730935ba5"
 }
