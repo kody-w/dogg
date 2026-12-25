@@ -1,22 +1,20 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-25T14:28:20.382Z",
+  "generated_utc": "2026-12-25T20:01:05.947Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3062,
-    "frame_hash": "0347e50d602e48a3559a5bfa6a1a2b26b4e6f5d4be5f80dffdbd0a9d5125697a",
-    "utc": "2026-12-25T14:28:09.678Z"
+    "seq": 3063,
+    "frame_hash": "05cd3bcc7f3634d8b21fbc6512a010905beeb80ef5f73268f56016811c83cc63",
+    "utc": "2026-12-25T20:01:00.328Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
     "world": {
-      "state": "partial",
+      "state": "current",
       "ticks_behind": 0,
-      "sources_failed": [
-        "iss"
-      ],
+      "sources_failed": [],
       "last_refresh": "ok",
       "retained_last_good": false
     },
@@ -28,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3063,
-      "head_frame": "0347e50d602e48a3559a5bfa6a1a2b26b4e6f5d4be5f80dffdbd0a9d5125697a"
+      "count": 3064,
+      "head_frame": "05cd3bcc7f3634d8b21fbc6512a010905beeb80ef5f73268f56016811c83cc63"
     },
     "world": {
-      "count": 2967,
-      "head_frame": "f81d4860c197fb22cf8902262c873a3e9dd6a4441408f71e2caa5a4ef254f1bb"
+      "count": 2968,
+      "head_frame": "b46cadfe053b6a3f4cb42f1f56866b23337e57c5ea97b27099788c226d69427f"
     },
     "registry": {
       "count": 25,
@@ -41,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "f81d4860c197fb22cf8902262c873a3e9dd6a4441408f71e2caa5a4ef254f1bb",
-    "seq": 2966,
-    "utc": "2026-12-25T14:28:19.022Z",
-    "tick": 3062,
-    "tick_frame": "0347e50d602e48a3559a5bfa6a1a2b26b4e6f5d4be5f80dffdbd0a9d5125697a",
+    "frame_hash": "b46cadfe053b6a3f4cb42f1f56866b23337e57c5ea97b27099788c226d69427f",
+    "seq": 2967,
+    "utc": "2026-12-25T20:01:04.735Z",
+    "tick": 3063,
+    "tick_frame": "05cd3bcc7f3634d8b21fbc6512a010905beeb80ef5f73268f56016811c83cc63",
     "data": {
       "btc_block_height": {
-        "height": 981561
+        "height": 981593
       },
       "btc_usd": {
-        "spot": "49625.24"
+        "spot": "49438.89"
       },
       "fx_usd": {
         "EUR": "0.9343",
@@ -60,45 +58,49 @@
         "CNY": "6.6887"
       },
       "crypto_market": {
-        "total_mcap_usd": "1836118880770",
-        "btc_dominance_pct": "54.5"
+        "total_mcap_usd": "1827003683947",
+        "btc_dominance_pct": "54.4"
       },
       "btc_fees": {
-        "fastest_sat_vb": 1,
+        "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 69365
+        "tx_count": 74054
       },
       "earthquakes_past_hour": {
         "count": 7,
-        "max_mag": "2.7"
+        "max_mag": "3.4"
+      },
+      "iss": {
+        "lat": "11.097",
+        "lon": "45.803"
       },
       "space_weather": {
-        "kp": "2.33",
-        "at": "2026-12-25T09:00:00"
+        "kp": "2.67",
+        "at": "2026-12-25T15:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 59,
+        "gco2_kwh": 43,
         "index": "low"
       },
       "hn_top": {
-        "id": 51049398,
-        "title": "The Grug Brained Developer"
+        "id": 51052051,
+        "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will Variational launch a token by December 31, 2026?",
-            "yes_price": "0.0035"
+            "question": "Spurs vs. Knicks",
+            "yes_price": "0.9995"
           },
           {
-            "question": "Trump out as President before 2027?",
-            "yes_price": "0.0025"
+            "question": "Packers vs. Bears",
+            "yes_price": "0.365"
           },
           {
-            "question": "Will Satoshi move any Bitcoin in 2026?",
-            "yes_price": "0.0095"
+            "question": "Spread: Bears (-3.5)",
+            "yes_price": "0.435"
           }
         ]
       }
@@ -262,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "ca533c384b0f25e88b27d16e66b0538b1017608d2c5d2fae0f48e50ac8486383"
+  "input_fingerprint": "b9fa5eca4a4a21ab90c748a92b0884656219f588f384ed1726b7d6d0358c608d"
 }
