@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-25T23:57:19.567Z",
+  "generated_utc": "2026-12-26T04:45:07.081Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3064,
-    "frame_hash": "8ba5093b40f0bf594b65eb3ef2132611d9a5c5098c20db1d0b65163a16dacf53",
-    "utc": "2026-12-25T23:57:11.949Z"
+    "seq": 3065,
+    "frame_hash": "e796b67a5c6c92e549727827c0c9b10557a9e92567e471cd79241889e6a01e72",
+    "utc": "2026-12-26T04:45:00.671Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3065,
-      "head_frame": "8ba5093b40f0bf594b65eb3ef2132611d9a5c5098c20db1d0b65163a16dacf53"
+      "count": 3066,
+      "head_frame": "e796b67a5c6c92e549727827c0c9b10557a9e92567e471cd79241889e6a01e72"
     },
     "world": {
-      "count": 2969,
-      "head_frame": "e9e3f302c0df6b5589c20501d54c3a856a8f68188f92a0d7fe474bec67117440"
+      "count": 2970,
+      "head_frame": "763e4edacbfb37e44f118501ef7d87294d0d8067964fb8ee6e62132d65498b21"
     },
     "registry": {
       "count": 25,
@@ -39,49 +39,49 @@
     }
   },
   "world": {
-    "frame_hash": "e9e3f302c0df6b5589c20501d54c3a856a8f68188f92a0d7fe474bec67117440",
-    "seq": 2968,
-    "utc": "2026-12-25T23:57:18.529Z",
-    "tick": 3064,
-    "tick_frame": "8ba5093b40f0bf594b65eb3ef2132611d9a5c5098c20db1d0b65163a16dacf53",
+    "frame_hash": "763e4edacbfb37e44f118501ef7d87294d0d8067964fb8ee6e62132d65498b21",
+    "seq": 2969,
+    "utc": "2026-12-26T04:45:06.002Z",
+    "tick": 3065,
+    "tick_frame": "e796b67a5c6c92e549727827c0c9b10557a9e92567e471cd79241889e6a01e72",
     "data": {
       "btc_block_height": {
-        "height": 981612
+        "height": 981641
       },
       "btc_usd": {
-        "spot": "49862.91"
+        "spot": "48882.51"
       },
       "fx_usd": {
-        "EUR": "0.9343",
-        "GBP": "0.7823",
-        "JPY": "161.9349",
-        "CNY": "6.6887"
+        "EUR": "0.9346",
+        "GBP": "0.7819",
+        "JPY": "161.8941",
+        "CNY": "6.6886"
       },
       "crypto_market": {
-        "total_mcap_usd": "1839808545933",
-        "btc_dominance_pct": "54.5"
+        "total_mcap_usd": "1809221630140",
+        "btc_dominance_pct": "54.3"
       },
       "btc_fees": {
-        "fastest_sat_vb": 2,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 72065
+        "tx_count": 85589
       },
       "earthquakes_past_hour": {
-        "count": 12,
-        "max_mag": "2.6"
+        "count": 8,
+        "max_mag": "4.2"
       },
       "iss": {
-        "lat": "-23.455",
-        "lon": "176.864"
+        "lat": "-46.038",
+        "lon": "138.471"
       },
       "space_weather": {
-        "kp": "2.33",
-        "at": "2026-12-25T18:00:00"
+        "kp": "1.0",
+        "at": "2026-12-26T00:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 54,
+        "gco2_kwh": 44,
         "index": "low"
       },
       "hn_top": {
@@ -91,16 +91,16 @@
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Bills vs. Broncos",
-            "yes_price": "0.545"
+            "question": "Nuggets vs. Warriors",
+            "yes_price": "0.435"
           },
           {
-            "question": "76ers vs. Lakers",
-            "yes_price": "0.515"
+            "question": "Will Satoshi move any Bitcoin in 2026?",
+            "yes_price": "0.0095"
           },
           {
-            "question": "Spread: Bills (-2.5)",
-            "yes_price": "0.375"
+            "question": "US strike on Cuba by December 31?",
+            "yes_price": "0.185"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "b4cdef3e48dd3064576684963a38472f0807ca6148654f3cc885e215ccf1742c"
+  "input_fingerprint": "690436721b11e79bf7fe8d025555bdefaa8c9d3f36c421cab0284ef9e3a10212"
 }
