@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-26T16:55:54.329Z",
+  "generated_utc": "2026-12-26T20:37:17.748Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3067,
-    "frame_hash": "2a11bbe0917103b178a6fc4f6bfbe384ee0411cfab8e43288a5580e05426570c",
-    "utc": "2026-12-26T16:55:47.188Z"
+    "seq": 3068,
+    "frame_hash": "b3b2b30e7366fd135ffb71da04420a8f442240f9366cd458add5b75f17b25afb",
+    "utc": "2026-12-26T20:37:12.425Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3068,
-      "head_frame": "2a11bbe0917103b178a6fc4f6bfbe384ee0411cfab8e43288a5580e05426570c"
+      "count": 3069,
+      "head_frame": "b3b2b30e7366fd135ffb71da04420a8f442240f9366cd458add5b75f17b25afb"
     },
     "world": {
-      "count": 2972,
-      "head_frame": "f1f0a309004d5722778a8ad3a1d9c6bc3f88f407c44ec9eef757830ea066dbfe"
+      "count": 2973,
+      "head_frame": "044117f1757a261891ee53ecfef694d100b1cccaa4cf4a7a89eca470ecd933e8"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "f1f0a309004d5722778a8ad3a1d9c6bc3f88f407c44ec9eef757830ea066dbfe",
-    "seq": 2971,
-    "utc": "2026-12-26T16:55:53.256Z",
-    "tick": 3067,
-    "tick_frame": "2a11bbe0917103b178a6fc4f6bfbe384ee0411cfab8e43288a5580e05426570c",
+    "frame_hash": "044117f1757a261891ee53ecfef694d100b1cccaa4cf4a7a89eca470ecd933e8",
+    "seq": 2972,
+    "utc": "2026-12-26T20:37:16.348Z",
+    "tick": 3068,
+    "tick_frame": "b3b2b30e7366fd135ffb71da04420a8f442240f9366cd458add5b75f17b25afb",
     "data": {
       "btc_block_height": {
-        "height": 981707
+        "height": 981733
       },
       "btc_usd": {
-        "spot": "49305.19"
+        "spot": "49413.6"
       },
       "fx_usd": {
         "EUR": "0.9346",
@@ -58,7 +58,7 @@
         "CNY": "6.6886"
       },
       "crypto_market": {
-        "total_mcap_usd": "1790346705055",
+        "total_mcap_usd": "1796410500530",
         "btc_dominance_pct": "55.3"
       },
       "btc_fees": {
@@ -66,22 +66,22 @@
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 134586
+        "tx_count": 138260
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "2.6"
+        "count": 3,
+        "max_mag": "1.7"
       },
       "iss": {
-        "lat": "-15.620",
-        "lon": "-89.241"
+        "lat": "-16.980",
+        "lon": "7.870"
       },
       "space_weather": {
-        "kp": "0.67",
-        "at": "2026-12-26T12:00:00"
+        "kp": "1.33",
+        "at": "2026-12-26T15:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 65,
+        "gco2_kwh": 51,
         "index": "low"
       },
       "hn_top": {
@@ -91,16 +91,16 @@
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Tottenham Hotspur FC vs. AFC Bournemouth: O/U 2.5",
+            "question": "Trail Blazers vs. Wizards",
             "yes_price": "0.0005"
           },
           {
-            "question": "Hull City AFC vs. Liverpool FC: O/U 3.5",
-            "yes_price": "0.415"
+            "question": "Newcastle United FC vs. Manchester City FC: O/U 2.5",
+            "yes_price": "0.645"
           },
           {
-            "question": "US strike on Cuba by December 31?",
-            "yes_price": "0.1775"
+            "question": "Will Manchester City FC win on 2026-12-26?",
+            "yes_price": "0.675"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "1775beb51e70b5896714694afbaa756103766ce02cec7ed9b16a780ea48bc40a"
+  "input_fingerprint": "cfce4f9e9d55384cbfc0119a226112849962f3c88e3afa91266422152536fb83"
 }
