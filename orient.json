@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-26T20:37:17.748Z",
+  "generated_utc": "2026-12-27T00:03:31.591Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3068,
-    "frame_hash": "b3b2b30e7366fd135ffb71da04420a8f442240f9366cd458add5b75f17b25afb",
-    "utc": "2026-12-26T20:37:12.425Z"
+    "seq": 3069,
+    "frame_hash": "2cfc2b071f56b4160eb0e97a2c38ad223c91894f98e6e5ed97e63b9fcfdbc0f4",
+    "utc": "2026-12-27T00:03:24.702Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3069,
-      "head_frame": "b3b2b30e7366fd135ffb71da04420a8f442240f9366cd458add5b75f17b25afb"
+      "count": 3070,
+      "head_frame": "2cfc2b071f56b4160eb0e97a2c38ad223c91894f98e6e5ed97e63b9fcfdbc0f4"
     },
     "world": {
-      "count": 2973,
-      "head_frame": "044117f1757a261891ee53ecfef694d100b1cccaa4cf4a7a89eca470ecd933e8"
+      "count": 2974,
+      "head_frame": "ccc28a06efeda1f255b3bd19028878ed41a331006c6650dcb697ad13b48370c5"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "044117f1757a261891ee53ecfef694d100b1cccaa4cf4a7a89eca470ecd933e8",
-    "seq": 2972,
-    "utc": "2026-12-26T20:37:16.348Z",
-    "tick": 3068,
-    "tick_frame": "b3b2b30e7366fd135ffb71da04420a8f442240f9366cd458add5b75f17b25afb",
+    "frame_hash": "ccc28a06efeda1f255b3bd19028878ed41a331006c6650dcb697ad13b48370c5",
+    "seq": 2973,
+    "utc": "2026-12-27T00:03:30.528Z",
+    "tick": 3069,
+    "tick_frame": "2cfc2b071f56b4160eb0e97a2c38ad223c91894f98e6e5ed97e63b9fcfdbc0f4",
     "data": {
       "btc_block_height": {
-        "height": 981733
+        "height": 981757
       },
       "btc_usd": {
-        "spot": "49413.6"
+        "spot": "49275.38"
       },
       "fx_usd": {
         "EUR": "0.9346",
@@ -58,7 +58,7 @@
         "CNY": "6.6886"
       },
       "crypto_market": {
-        "total_mcap_usd": "1796410500530",
+        "total_mcap_usd": "1789895532794",
         "btc_dominance_pct": "55.3"
       },
       "btc_fees": {
@@ -66,22 +66,22 @@
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 138260
+        "tx_count": 135370
       },
       "earthquakes_past_hour": {
-        "count": 3,
-        "max_mag": "1.7"
+        "count": 6,
+        "max_mag": "1.4"
       },
       "iss": {
-        "lat": "-16.980",
-        "lon": "7.870"
+        "lat": "41.716",
+        "lon": "13.952"
       },
       "space_weather": {
-        "kp": "1.33",
-        "at": "2026-12-26T15:00:00"
+        "kp": "2.33",
+        "at": "2026-12-26T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 51,
+        "gco2_kwh": 42,
         "index": "low"
       },
       "hn_top": {
@@ -91,16 +91,16 @@
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Trail Blazers vs. Wizards",
-            "yes_price": "0.0005"
+            "question": "Bengals vs. Colts",
+            "yes_price": "0.9945"
           },
           {
-            "question": "Newcastle United FC vs. Manchester City FC: O/U 2.5",
-            "yes_price": "0.645"
+            "question": "Illinois vs. North Carolina",
+            "yes_price": "0.9995"
           },
           {
-            "question": "Will Manchester City FC win on 2026-12-26?",
-            "yes_price": "0.675"
+            "question": "US strike on Cuba by December 31?",
+            "yes_price": "0.1575"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "cfce4f9e9d55384cbfc0119a226112849962f3c88e3afa91266422152536fb83"
+  "input_fingerprint": "105f62ceab1781d6d31bbdcde31a4f4ad96c8ba629ed76a949e8978a23b2c2a5"
 }
