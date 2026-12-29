@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-29T18:28:12.109Z",
+  "generated_utc": "2026-12-29T23:52:33.683Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3079,
-    "frame_hash": "2e31f0c4b68e26dbf867be071f5b6c0c92a8b66fb0db94d452e38769ff0e519b",
-    "utc": "2026-12-29T18:28:02.517Z"
+    "seq": 3080,
+    "frame_hash": "b6804cd052bfef6aa0e1625e32ed3034e421367ba4b34f066b04b51ff6f0bdd6",
+    "utc": "2026-12-29T23:52:27.368Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3080,
-      "head_frame": "2e31f0c4b68e26dbf867be071f5b6c0c92a8b66fb0db94d452e38769ff0e519b"
+      "count": 3081,
+      "head_frame": "b6804cd052bfef6aa0e1625e32ed3034e421367ba4b34f066b04b51ff6f0bdd6"
     },
     "world": {
-      "count": 2984,
-      "head_frame": "d071153b619fd3252050723f44b14a646ab8547a403d1114a341d7edc20f1fad"
+      "count": 2985,
+      "head_frame": "9fd032b1c7f542368d49c140cf1f78ea5e015efa8bb9ea0b06c9d6d1a34c1cc5"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "d071153b619fd3252050723f44b14a646ab8547a403d1114a341d7edc20f1fad",
-    "seq": 2983,
-    "utc": "2026-12-29T18:28:10.715Z",
-    "tick": 3079,
-    "tick_frame": "2e31f0c4b68e26dbf867be071f5b6c0c92a8b66fb0db94d452e38769ff0e519b",
+    "frame_hash": "9fd032b1c7f542368d49c140cf1f78ea5e015efa8bb9ea0b06c9d6d1a34c1cc5",
+    "seq": 2984,
+    "utc": "2026-12-29T23:52:32.298Z",
+    "tick": 3080,
+    "tick_frame": "b6804cd052bfef6aa0e1625e32ed3034e421367ba4b34f066b04b51ff6f0bdd6",
     "data": {
       "btc_block_height": {
-        "height": 982201
+        "height": 982222
       },
       "btc_usd": {
-        "spot": "47770.92"
+        "spot": "48023.99"
       },
       "fx_usd": {
         "EUR": "0.9364",
@@ -58,49 +58,49 @@
         "CNY": "6.6916"
       },
       "crypto_market": {
-        "total_mcap_usd": "1776786501545",
-        "btc_dominance_pct": "54.2"
+        "total_mcap_usd": "1780888987973",
+        "btc_dominance_pct": "54.3"
       },
       "btc_fees": {
         "fastest_sat_vb": 3,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 177806
+        "tx_count": 177665
       },
       "earthquakes_past_hour": {
         "count": 4,
-        "max_mag": "2.3"
+        "max_mag": "4.9"
       },
       "iss": {
-        "lat": "22.470",
-        "lon": "55.768"
+        "lat": "-20.952",
+        "lon": "151.883"
       },
       "space_weather": {
         "kp": "3.0",
-        "at": "2026-12-29T15:00:00"
+        "at": "2026-12-29T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 70,
+        "gco2_kwh": 42,
         "index": "low"
       },
       "hn_top": {
-        "id": 51104011,
-        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code"
+        "id": 51109070,
+        "title": "A 26-year-old glibc bug that gives you root without a password"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "Will the U.S. invade Cuba in 2026?",
-            "yes_price": "0.0175"
+            "question": "East Carolina vs. South Carolina",
+            "yes_price": "0.0005"
           },
           {
-            "question": "Will Stephen Miller win the 2028 Republican presidential nomination?",
-            "yes_price": "0.0025"
+            "question": "Oklahoma State vs. Clemson",
+            "yes_price": "0.765"
           },
           {
-            "question": "Cuban regime falls by December 31, 2026?",
-            "yes_price": "0.01"
+            "question": "Magic vs. Hornets",
+            "yes_price": "0.495"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "752defd0342982d08c50b3afb4cec55fd2df7b99b2717f1b1aa5a4345de54c75"
+  "input_fingerprint": "38e9a06b0c948491dac9052a4c2cc9c16f5ae433ba414e3a95b60690c62f0ba6"
 }
