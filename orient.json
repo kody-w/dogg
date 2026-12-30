@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-29T23:52:33.683Z",
+  "generated_utc": "2026-12-30T04:35:41.167Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3080,
-    "frame_hash": "b6804cd052bfef6aa0e1625e32ed3034e421367ba4b34f066b04b51ff6f0bdd6",
-    "utc": "2026-12-29T23:52:27.368Z"
+    "seq": 3081,
+    "frame_hash": "ec160f4f90b6f019118ee4921000239f6105210663fc527f4531fbe2dbbffbb7",
+    "utc": "2026-12-30T04:35:36.920Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3081,
-      "head_frame": "b6804cd052bfef6aa0e1625e32ed3034e421367ba4b34f066b04b51ff6f0bdd6"
+      "count": 3082,
+      "head_frame": "ec160f4f90b6f019118ee4921000239f6105210663fc527f4531fbe2dbbffbb7"
     },
     "world": {
-      "count": 2985,
-      "head_frame": "9fd032b1c7f542368d49c140cf1f78ea5e015efa8bb9ea0b06c9d6d1a34c1cc5"
+      "count": 2986,
+      "head_frame": "b85f5b71ebfe0c995f86f3e81c22a86facb0a780991404c008289670af31c7b7"
     },
     "registry": {
       "count": 25,
@@ -39,49 +39,49 @@
     }
   },
   "world": {
-    "frame_hash": "9fd032b1c7f542368d49c140cf1f78ea5e015efa8bb9ea0b06c9d6d1a34c1cc5",
-    "seq": 2984,
-    "utc": "2026-12-29T23:52:32.298Z",
-    "tick": 3080,
-    "tick_frame": "b6804cd052bfef6aa0e1625e32ed3034e421367ba4b34f066b04b51ff6f0bdd6",
+    "frame_hash": "b85f5b71ebfe0c995f86f3e81c22a86facb0a780991404c008289670af31c7b7",
+    "seq": 2985,
+    "utc": "2026-12-30T04:35:39.775Z",
+    "tick": 3081,
+    "tick_frame": "ec160f4f90b6f019118ee4921000239f6105210663fc527f4531fbe2dbbffbb7",
     "data": {
       "btc_block_height": {
-        "height": 982222
+        "height": 982260
       },
       "btc_usd": {
-        "spot": "48023.99"
+        "spot": "47894.41"
       },
       "fx_usd": {
-        "EUR": "0.9364",
-        "GBP": "0.7828",
-        "JPY": "162.5737",
-        "CNY": "6.6916"
+        "EUR": "0.9389",
+        "GBP": "0.7837",
+        "JPY": "162.6795",
+        "CNY": "6.6822"
       },
       "crypto_market": {
-        "total_mcap_usd": "1780888987973",
-        "btc_dominance_pct": "54.3"
+        "total_mcap_usd": "1778127516756",
+        "btc_dominance_pct": "54.1"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 177665
+        "tx_count": 175770
       },
       "earthquakes_past_hour": {
-        "count": 4,
-        "max_mag": "4.9"
+        "count": 9,
+        "max_mag": "5.0"
       },
       "iss": {
-        "lat": "-20.952",
-        "lon": "151.883"
+        "lat": "-33.753",
+        "lon": "94.128"
       },
       "space_weather": {
-        "kp": "3.0",
-        "at": "2026-12-29T18:00:00"
+        "kp": "4.33",
+        "at": "2026-12-30T00:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 42,
+        "gco2_kwh": 51,
         "index": "low"
       },
       "hn_top": {
@@ -91,16 +91,16 @@
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "East Carolina vs. South Carolina",
-            "yes_price": "0.0005"
+            "question": "Houston vs. Oregon",
+            "yes_price": "0.115"
           },
           {
-            "question": "Oklahoma State vs. Clemson",
-            "yes_price": "0.765"
+            "question": "Rockets vs. Lakers",
+            "yes_price": "0.455"
           },
           {
-            "question": "Magic vs. Hornets",
-            "yes_price": "0.495"
+            "question": "Nets vs. Trail Blazers",
+            "yes_price": "0.075"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "38e9a06b0c948491dac9052a4c2cc9c16f5ae433ba414e3a95b60690c62f0ba6"
+  "input_fingerprint": "ed5ee617c5b560243eb9c8fd700b81c5082c24f60dca02ea2f67154004b4b0c6"
 }
