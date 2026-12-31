@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2026-12-31T15:44:50.518Z",
+  "generated_utc": "2026-12-31T21:34:02.997Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3086,
-    "frame_hash": "ca3aebecee0bae544588c1f6b40d364cd3ba60ffd375d8fe3e7c970af0797fa5",
-    "utc": "2026-12-31T15:44:40.342Z"
+    "seq": 3087,
+    "frame_hash": "5acb0c91a5fabc91ec6b354cb1c2e63cd254e82f7c8df49634fa39ed3d55e6e6",
+    "utc": "2026-12-31T21:33:54.692Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3087,
-      "head_frame": "ca3aebecee0bae544588c1f6b40d364cd3ba60ffd375d8fe3e7c970af0797fa5"
+      "count": 3088,
+      "head_frame": "5acb0c91a5fabc91ec6b354cb1c2e63cd254e82f7c8df49634fa39ed3d55e6e6"
     },
     "world": {
-      "count": 2991,
-      "head_frame": "8d37abd0df99c0ed96f5a71ade15cd4d03008ad6f08794be2b776d0427ee46ff"
+      "count": 2992,
+      "head_frame": "7b37c32c9b88898750a57273c466105930d73bb655f693615976a69110a9c102"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "8d37abd0df99c0ed96f5a71ade15cd4d03008ad6f08794be2b776d0427ee46ff",
-    "seq": 2990,
-    "utc": "2026-12-31T15:44:49.377Z",
-    "tick": 3086,
-    "tick_frame": "ca3aebecee0bae544588c1f6b40d364cd3ba60ffd375d8fe3e7c970af0797fa5",
+    "frame_hash": "7b37c32c9b88898750a57273c466105930d73bb655f693615976a69110a9c102",
+    "seq": 2991,
+    "utc": "2026-12-31T21:34:02.101Z",
+    "tick": 3087,
+    "tick_frame": "5acb0c91a5fabc91ec6b354cb1c2e63cd254e82f7c8df49634fa39ed3d55e6e6",
     "data": {
       "btc_block_height": {
-        "height": 982479
+        "height": 982521
       },
       "btc_usd": {
-        "spot": "50134.64"
+        "spot": "49393.58"
       },
       "fx_usd": {
         "EUR": "0.9431",
@@ -58,49 +58,49 @@
         "CNY": "6.6754"
       },
       "crypto_market": {
-        "total_mcap_usd": "1836590324089",
-        "btc_dominance_pct": "54.7"
+        "total_mcap_usd": "1826272921433",
+        "btc_dominance_pct": "54.5"
       },
       "btc_fees": {
-        "fastest_sat_vb": 3,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 187635
+        "tx_count": 179663
       },
       "earthquakes_past_hour": {
-        "count": 4,
-        "max_mag": "2.7"
+        "count": 5,
+        "max_mag": "3.3"
       },
       "iss": {
-        "lat": "40.968",
-        "lon": "-156.729"
+        "lat": "28.707",
+        "lon": "3.192"
       },
       "space_weather": {
-        "kp": "2.67",
-        "at": "2026-12-31T12:00:00"
+        "kp": "3.0",
+        "at": "2026-12-31T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 58,
+        "gco2_kwh": 53,
         "index": "low"
       },
       "hn_top": {
-        "id": 51133672,
-        "title": "ChatGPT Desktop uploads local code with training and analytics off"
+        "id": 51136885,
+        "title": "River-1-Base: 2.66T-parameter open-weight model"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-            "yes_price": "0.1005"
+            "yes_price": "0.003"
           },
           {
-            "question": "Xi Jinping out before 2027?",
-            "yes_price": "0.0015"
+            "question": "Magic vs. Pacers",
+            "yes_price": "0.965"
           },
           {
-            "question": "Will the U.S. invade Cuba in 2026?",
-            "yes_price": "0.0035"
+            "question": "Florida vs. Nebraska",
+            "yes_price": "0.0005"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "62d7d419caed60f2044da62d95affcd181c6ed92e7884d95d0d7633df4d31cb2"
+  "input_fingerprint": "f0034b55d6072a540e7969f8aa0d9751b43fb7836bd1b1f1fbb652a565d79ff2"
 }
