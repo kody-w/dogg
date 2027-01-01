@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2027-01-01T17:44:52.163Z",
+  "generated_utc": "2027-01-01T22:54:56.953Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3090,
-    "frame_hash": "42092fcb4c33e4e325128a636a19fdc65c062f12e857cc59e604eef81a380fbe",
-    "utc": "2027-01-01T17:44:44.689Z"
+    "seq": 3091,
+    "frame_hash": "080e21ec2bbd1f7bc1ee255469232b2a64c8d3eafa84195e3c3fe1da8f0c73e8",
+    "utc": "2027-01-01T22:54:50.089Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3091,
-      "head_frame": "42092fcb4c33e4e325128a636a19fdc65c062f12e857cc59e604eef81a380fbe"
+      "count": 3092,
+      "head_frame": "080e21ec2bbd1f7bc1ee255469232b2a64c8d3eafa84195e3c3fe1da8f0c73e8"
     },
     "world": {
-      "count": 2995,
-      "head_frame": "67a342d139e52054656447c92ed163ff8b7e771bffebe7732941ede02baa5969"
+      "count": 2996,
+      "head_frame": "3cfafac9890c9a7b709db529aeb2ee72715ebcb1df0bb93411e18b26dd5c2c7a"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "67a342d139e52054656447c92ed163ff8b7e771bffebe7732941ede02baa5969",
-    "seq": 2994,
-    "utc": "2027-01-01T17:44:51.093Z",
-    "tick": 3090,
-    "tick_frame": "42092fcb4c33e4e325128a636a19fdc65c062f12e857cc59e604eef81a380fbe",
+    "frame_hash": "3cfafac9890c9a7b709db529aeb2ee72715ebcb1df0bb93411e18b26dd5c2c7a",
+    "seq": 2995,
+    "utc": "2027-01-01T22:54:55.566Z",
+    "tick": 3091,
+    "tick_frame": "080e21ec2bbd1f7bc1ee255469232b2a64c8d3eafa84195e3c3fe1da8f0c73e8",
     "data": {
       "btc_block_height": {
-        "height": 982644
+        "height": 982677
       },
       "btc_usd": {
-        "spot": "49198.91"
+        "spot": "47529.39"
       },
       "fx_usd": {
         "EUR": "0.9459",
@@ -58,49 +58,49 @@
         "CNY": "6.6763"
       },
       "crypto_market": {
-        "total_mcap_usd": "1826066335547",
-        "btc_dominance_pct": "54.1"
+        "total_mcap_usd": "1768109727643",
+        "btc_dominance_pct": "53.7"
       },
       "btc_fees": {
-        "fastest_sat_vb": 1,
+        "fastest_sat_vb": 2,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 185579
+        "tx_count": 187135
       },
       "earthquakes_past_hour": {
         "count": 6,
-        "max_mag": "2.5"
+        "max_mag": "3.0"
       },
       "iss": {
-        "lat": "38.850",
-        "lon": "69.308"
+        "lat": "3.555",
+        "lon": "128.350"
       },
       "space_weather": {
-        "kp": "2.0",
-        "at": "2027-01-01T12:00:00"
+        "kp": "4.0",
+        "at": "2027-01-01T18:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 136,
+        "gco2_kwh": 92,
         "index": "moderate"
       },
       "hn_top": {
-        "id": 51146184,
-        "title": "localhost has automatic subdomains"
+        "id": 51148915,
+        "title": "TRELLIS.3"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
-            "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-            "yes_price": "0.0005"
+            "question": "Israel x Iran ceasefire continues through January 1, 2027?",
+            "yes_price": "0.916"
           },
           {
             "question": "Israel x Iran ceasefire continues through January 2, 2027?",
-            "yes_price": "0.635"
+            "yes_price": "0.005"
           },
           {
-            "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-            "yes_price": "0.9055"
+            "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+            "yes_price": "0.0015"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "a0d0c1a700947951913ed1af67787e28253ad0eca75ab707bbb0bb4517edf09f"
+  "input_fingerprint": "e70dfc3aeff41c19fea2cde292f6ea967dc38de71edcba715cd89f5972efa49a"
 }
