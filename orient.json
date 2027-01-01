@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2027-01-01T02:08:28.540Z",
+  "generated_utc": "2027-01-01T09:43:02.229Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3088,
-    "frame_hash": "e2b3a574ab14e542962ce12f200ce0267b4493538267fea303f31d216d75d67a",
-    "utc": "2027-01-01T02:08:24.433Z"
+    "seq": 3089,
+    "frame_hash": "f6ecb2047afe793f7c51bd7745c4b270481dcbb55694598c68b1296a15589747",
+    "utc": "2027-01-01T09:42:57.510Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3089,
-      "head_frame": "e2b3a574ab14e542962ce12f200ce0267b4493538267fea303f31d216d75d67a"
+      "count": 3090,
+      "head_frame": "f6ecb2047afe793f7c51bd7745c4b270481dcbb55694598c68b1296a15589747"
     },
     "world": {
-      "count": 2993,
-      "head_frame": "bb7c82be5972f1a78e2f255405ac7ac2ea75ef9368207a3360cecc1e383c70e6"
+      "count": 2994,
+      "head_frame": "bea53eee2000eea4c5faad89141057d0a6113ca0dc6fb4ce203e63b94f2b09c2"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "bb7c82be5972f1a78e2f255405ac7ac2ea75ef9368207a3360cecc1e383c70e6",
-    "seq": 2992,
-    "utc": "2027-01-01T02:08:27.417Z",
-    "tick": 3088,
-    "tick_frame": "e2b3a574ab14e542962ce12f200ce0267b4493538267fea303f31d216d75d67a",
+    "frame_hash": "bea53eee2000eea4c5faad89141057d0a6113ca0dc6fb4ce203e63b94f2b09c2",
+    "seq": 2993,
+    "utc": "2027-01-01T09:43:01.089Z",
+    "tick": 3089,
+    "tick_frame": "f6ecb2047afe793f7c51bd7745c4b270481dcbb55694598c68b1296a15589747",
     "data": {
       "btc_block_height": {
-        "height": 982555
+        "height": 982606
       },
       "btc_usd": {
-        "spot": "49239.53"
+        "spot": "49461.57"
       },
       "fx_usd": {
         "EUR": "0.9459",
@@ -58,7 +58,7 @@
         "CNY": "6.6763"
       },
       "crypto_market": {
-        "total_mcap_usd": "1817231588384",
+        "total_mcap_usd": "1827459811395",
         "btc_dominance_pct": "54.5"
       },
       "btc_fees": {
@@ -66,41 +66,41 @@
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 180117
+        "tx_count": 177734
       },
       "earthquakes_past_hour": {
-        "count": 5,
+        "count": 13,
         "max_mag": "2.2"
       },
       "iss": {
-        "lat": "17.008",
-        "lon": "-78.154"
+        "lat": "-12.183",
+        "lon": "142.613"
       },
       "space_weather": {
-        "kp": "2.33",
-        "at": "2026-12-31T21:00:00"
+        "kp": "2.67",
+        "at": "2027-01-01T06:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 64,
-        "index": "low"
+        "gco2_kwh": 128,
+        "index": "moderate"
       },
       "hn_top": {
-        "id": 51136885,
-        "title": "River-1-Base: 2.66T-parameter open-weight model"
+        "id": 51143884,
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-            "yes_price": "0.0015"
-          },
-          {
-            "question": "USC vs. Ole Miss",
             "yes_price": "0.0005"
           },
           {
-            "question": "Will China invade Taiwan by end of 2026?",
-            "yes_price": "0.0015"
+            "question": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+            "yes_price": "0.915"
+          },
+          {
+            "question": "Will the Fed increase interest rates by 50+ bps after the January 2027 meeting?",
+            "yes_price": "0.0115"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "8099dc133990afd8457d47f93b00972e00c7a69d52a06c467832e01a361675bd"
+  "input_fingerprint": "bcb599dedbb8ab07294eb3c244703241a338e827ef9879c8e0bd328550b0c09c"
 }
