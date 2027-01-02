@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2027-01-02T03:02:00.533Z",
+  "generated_utc": "2027-01-02T10:16:00.548Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3092,
-    "frame_hash": "6358bc0c9e63cd7cb4f294236c7519bf4a6c19695984f3352ca8aa96c1be52aa",
-    "utc": "2027-01-02T03:01:48.355Z"
+    "seq": 3093,
+    "frame_hash": "bd8419e01cb50a3ec5e50d218094163c63c80c5ded1a55889504413e695e3916",
+    "utc": "2027-01-02T10:15:55.140Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3093,
-      "head_frame": "6358bc0c9e63cd7cb4f294236c7519bf4a6c19695984f3352ca8aa96c1be52aa"
+      "count": 3094,
+      "head_frame": "bd8419e01cb50a3ec5e50d218094163c63c80c5ded1a55889504413e695e3916"
     },
     "world": {
-      "count": 2997,
-      "head_frame": "ce13b572016f170edc1158535673e1f1cab4a55304179e8c41ca2c17a01b5dca"
+      "count": 2998,
+      "head_frame": "f997ac06a1b60ca2a22eb6e297a838978f8b5e0c911c75c9ee74057169d39186"
     },
     "registry": {
       "count": 25,
@@ -39,17 +39,17 @@
     }
   },
   "world": {
-    "frame_hash": "ce13b572016f170edc1158535673e1f1cab4a55304179e8c41ca2c17a01b5dca",
-    "seq": 2996,
-    "utc": "2027-01-02T03:01:59.093Z",
-    "tick": 3092,
-    "tick_frame": "6358bc0c9e63cd7cb4f294236c7519bf4a6c19695984f3352ca8aa96c1be52aa",
+    "frame_hash": "f997ac06a1b60ca2a22eb6e297a838978f8b5e0c911c75c9ee74057169d39186",
+    "seq": 2997,
+    "utc": "2027-01-02T10:15:59.748Z",
+    "tick": 3093,
+    "tick_frame": "bd8419e01cb50a3ec5e50d218094163c63c80c5ded1a55889504413e695e3916",
     "data": {
       "btc_block_height": {
-        "height": 982702
+        "height": 982751
       },
       "btc_usd": {
-        "spot": "47148.34"
+        "spot": "46991.66"
       },
       "fx_usd": {
         "EUR": "0.9468",
@@ -58,41 +58,41 @@
         "CNY": "6.6795"
       },
       "crypto_market": {
-        "total_mcap_usd": "1762469551083",
-        "btc_dominance_pct": "53.8"
+        "total_mcap_usd": "1720807699594",
+        "btc_dominance_pct": "54.8"
       },
       "btc_fees": {
         "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 185891
+        "tx_count": 185167
       },
       "earthquakes_past_hour": {
         "count": 8,
-        "max_mag": "3.5"
+        "max_mag": "2.6"
       },
       "iss": {
-        "lat": "39.092",
-        "lon": "-71.863"
+        "lat": "-44.727",
+        "lon": "86.835"
       },
       "space_weather": {
-        "kp": "3.33",
-        "at": "2027-01-01T21:00:00"
+        "kp": "2.0",
+        "at": "2027-01-02T06:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 83,
+        "gco2_kwh": 101,
         "index": "moderate"
       },
       "hn_top": {
-        "id": 51147014,
-        "title": "Ask HN: What tools are you using to avoid AI lock in?"
+        "id": 51155532,
+        "title": "Stewart Brand has died"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-            "yes_price": "0.97"
+            "yes_price": "0.987"
           },
           {
             "question": "US x Iran effective ceasefire continues through December 31, 2026?",
@@ -100,7 +100,7 @@
           },
           {
             "question": "Iran leadership change by January 31, 2027?",
-            "yes_price": "0.6725"
+            "yes_price": "0.5475"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "1d6147be6338b9d4dca2df2af54c58da92b45f5e79524e1adc6d6c9af173259c"
+  "input_fingerprint": "970e297cad292f368dbc5ebf13093c650c1902ba13c575bb3efab56b0b5cfbb1"
 }
