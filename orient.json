@@ -1,13 +1,13 @@
 {
   "schema": "dogg/0-orient",
-  "generated_utc": "2027-01-01T22:54:56.953Z",
+  "generated_utc": "2027-01-02T03:02:00.533Z",
   "projection_version": 1,
   "protocol": "https://github.com/kody-w/dogg/blob/main/PROTOCOL.md",
   "subscriptions_url": "https://kody-w.github.io/dogg/subscriptions.json",
   "tick": {
-    "seq": 3091,
-    "frame_hash": "080e21ec2bbd1f7bc1ee255469232b2a64c8d3eafa84195e3c3fe1da8f0c73e8",
-    "utc": "2027-01-01T22:54:50.089Z"
+    "seq": 3092,
+    "frame_hash": "6358bc0c9e63cd7cb4f294236c7519bf4a6c19695984f3352ca8aa96c1be52aa",
+    "utc": "2027-01-02T03:01:48.355Z"
   },
   "status": {
     "scope": "derived native data; bounded latest/predecessor integrity, not signatures or RAPP1 conformance",
@@ -26,12 +26,12 @@
   },
   "sources": {
     "ticks": {
-      "count": 3092,
-      "head_frame": "080e21ec2bbd1f7bc1ee255469232b2a64c8d3eafa84195e3c3fe1da8f0c73e8"
+      "count": 3093,
+      "head_frame": "6358bc0c9e63cd7cb4f294236c7519bf4a6c19695984f3352ca8aa96c1be52aa"
     },
     "world": {
-      "count": 2996,
-      "head_frame": "3cfafac9890c9a7b709db529aeb2ee72715ebcb1df0bb93411e18b26dd5c2c7a"
+      "count": 2997,
+      "head_frame": "ce13b572016f170edc1158535673e1f1cab4a55304179e8c41ca2c17a01b5dca"
     },
     "registry": {
       "count": 25,
@@ -39,68 +39,68 @@
     }
   },
   "world": {
-    "frame_hash": "3cfafac9890c9a7b709db529aeb2ee72715ebcb1df0bb93411e18b26dd5c2c7a",
-    "seq": 2995,
-    "utc": "2027-01-01T22:54:55.566Z",
-    "tick": 3091,
-    "tick_frame": "080e21ec2bbd1f7bc1ee255469232b2a64c8d3eafa84195e3c3fe1da8f0c73e8",
+    "frame_hash": "ce13b572016f170edc1158535673e1f1cab4a55304179e8c41ca2c17a01b5dca",
+    "seq": 2996,
+    "utc": "2027-01-02T03:01:59.093Z",
+    "tick": 3092,
+    "tick_frame": "6358bc0c9e63cd7cb4f294236c7519bf4a6c19695984f3352ca8aa96c1be52aa",
     "data": {
       "btc_block_height": {
-        "height": 982677
+        "height": 982702
       },
       "btc_usd": {
-        "spot": "47529.39"
+        "spot": "47148.34"
       },
       "fx_usd": {
-        "EUR": "0.9459",
-        "GBP": "0.7877",
-        "JPY": "162.7385",
-        "CNY": "6.6763"
+        "EUR": "0.9468",
+        "GBP": "0.7881",
+        "JPY": "162.8107",
+        "CNY": "6.6795"
       },
       "crypto_market": {
-        "total_mcap_usd": "1768109727643",
-        "btc_dominance_pct": "53.7"
+        "total_mcap_usd": "1762469551083",
+        "btc_dominance_pct": "53.8"
       },
       "btc_fees": {
-        "fastest_sat_vb": 2,
+        "fastest_sat_vb": 1,
         "hour_sat_vb": 1
       },
       "btc_mempool": {
-        "tx_count": 187135
+        "tx_count": 185891
       },
       "earthquakes_past_hour": {
-        "count": 6,
-        "max_mag": "3.0"
+        "count": 8,
+        "max_mag": "3.5"
       },
       "iss": {
-        "lat": "3.555",
-        "lon": "128.350"
+        "lat": "39.092",
+        "lon": "-71.863"
       },
       "space_weather": {
-        "kp": "4.0",
-        "at": "2027-01-01T18:00:00"
+        "kp": "3.33",
+        "at": "2027-01-01T21:00:00"
       },
       "grid_carbon_gb": {
-        "gco2_kwh": 92,
+        "gco2_kwh": 83,
         "index": "moderate"
       },
       "hn_top": {
-        "id": 51148915,
-        "title": "TRELLIS.3"
+        "id": 51147014,
+        "title": "Ask HN: What tools are you using to avoid AI lock in?"
       },
       "prediction_markets": {
         "top_by_volume": [
           {
             "question": "Israel x Iran ceasefire continues through January 1, 2027?",
-            "yes_price": "0.916"
-          },
-          {
-            "question": "Israel x Iran ceasefire continues through January 2, 2027?",
-            "yes_price": "0.005"
+            "yes_price": "0.97"
           },
           {
             "question": "US x Iran effective ceasefire continues through December 31, 2026?",
-            "yes_price": "0.0015"
+            "yes_price": "0.0005"
+          },
+          {
+            "question": "Iran leadership change by January 31, 2027?",
+            "yes_price": "0.6725"
           }
         ]
       }
@@ -264,5 +264,5 @@
     "witness:@kody-w/dogg-battlestation": "RUSK BARB SCEPTER SERPENT VECTOR MUSK BIND",
     "world:@kody-w/dogg": "TAUNT ZOOM HUNTER JADE TORCH QUAKE FORGE"
   },
-  "input_fingerprint": "e70dfc3aeff41c19fea2cde292f6ea967dc38de71edcba715cd89f5972efa49a"
+  "input_fingerprint": "1d6147be6338b9d4dca2df2af54c58da92b45f5e79524e1adc6d6c9af173259c"
 }
